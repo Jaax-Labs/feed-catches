@@ -1,7 +1,197 @@
 {
- "generatedAt": "2026-11-30T04:31:15.804Z",
+ "generatedAt": "2026-11-30T05:00:38.062Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-00i1b1t",
+   "pri": 45,
+   "kind": "note",
+   "title": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+   "ctx": "AI search visibility is now tracked by counting which sources AI answer engines such as ChatGPT, Google AI Overviews and Perplexity cite, often for answer engine optimization (AEO) and generative engine optimization (GEO). This paper explains what those citation numbers measure and when two of them can be compared. Every such number, whether a citation rate, a citation stability figure or a brand's AI visibility score, is an average of one underlying quantity: the probability that a source is sh",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.36697v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-11-30T05:00:26.242Z",
+   "tier": "B",
+   "itemTs": "2026-11-26T22:31:05.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-094xza3",
+   "pri": 45,
+   "kind": "note",
+   "title": "Tournament on Path: Global Relation Abstraction and Pair-wise Ranking for Knowledge Graph Reasoning",
+   "ctx": "While Large Language Models (LLMs) integrated with Knowledge Graphs (KGs) show promise in multi-hop reasoning, existing step-wise frameworks suffer from shortsighted pruning decisions and unstable individual candidate scoring. To address these limitations, we propose Tournament on Path (ToP), which abstracts graphs into entity-agnostic relation paths, enabling global reasoning, and introduces a tournament pair-wise ranking strategy for more robust candidate selection. Evaluated on four benchmark",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.36664v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-11-30T05:00:26.242Z",
+   "tier": "B",
+   "itemTs": "2026-11-26T21:41:29.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "graph-memory"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0ezpeo1",
+   "pri": 45,
+   "kind": "note",
+   "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+   "ctx": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their input sequentially, whereas Diffusion Large Language Models (dLLMs) can read it with bidirectional attention. Hence, dLLMs are strong candidates as judges. In this work we present the first evaluation of dLLMs as judges on nine evaluation biases. Furthermore, we introduce paradigm bias, a judge's pre",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.36705v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-11-30T05:00:26.242Z",
+   "tier": "B",
+   "itemTs": "2026-11-26T22:40:23.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0fyl6m2",
+   "pri": 45,
+   "kind": "note",
+   "title": "EviCastKV: Query-Conditioned Multimodal KV Cache Compression",
+   "ctx": "Multimodal large language models produce large key--value (KV) caches, making compression a joint problem of evidence retention, physical allocation, and execution cost. We present EviCastKV, a training-free approach to query-conditioned cache construction with exact-retention and shared-source configurations. Exact retention combines prompt-conditioned demand, value-sensitive inter-modal coverage, and routed planning. A shared capacity transaction packs selected original K/V entries under an in",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.36649v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-11-30T05:00:26.242Z",
+   "tier": "B",
+   "itemTs": "2026-11-26T21:10:32.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0gcm049",
+   "pri": 45,
+   "kind": "note",
+   "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+   "ctx": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthesizers, teachers, and judges. The ability of unified audio models to generate both text and audio raises a natural question: can these models generate their own training data and use it to improve themselves? We introduce Crossfeed, a post-training framework that improves the understanding, judging,",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.36734v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-11-30T05:00:26.242Z",
+   "tier": "B",
+   "itemTs": "2026-11-26T23:47:27.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0gw9wcc",
+   "pri": 45,
+   "kind": "note",
+   "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
+   "ctx": "Much of the difficulty of a job is organizational: it comes from the people around the work, and few agent benchmarks measure it. We introduce CoworkerBench, a new form of evaluation: an AI agent spends a workday as one of the coworkers in a simulated organization, on 100 tasks of everyday work built so that their difficulty is organizational, not technical. Its colleagues are LLM agents with roles, authority and goals of their own, and the environment controls when they act. To pass, the agent ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.36650v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-11-30T05:00:26.242Z",
+   "tier": "B",
+   "itemTs": "2026-11-26T21:12:10.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0sv6kxc",
+   "pri": 45,
+   "kind": "note",
+   "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
+   "ctx": "Single-pass decision models evaluate typed readout heads (choice, noul, score) in one O(1) forward pass. We prove and show empirically that training unconditioned heads under proper scoring rules over conflicting goals forces the Bayes-optimal predictor to average across latent priority orders (\\hat{p}^* \\approx 0.50), inducing Trade-Off Paralysis and 0% policy steerability. Moreover, closed-simplex decoding (\\sum_{k=1}^K P(u_k) = 1) forces execution of the lesser evil when every option is destr",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.36690v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-11-30T05:00:26.242Z",
+   "tier": "B",
+   "itemTs": "2026-11-26T22:09:52.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0uxjyd2",
+   "pri": 45,
+   "kind": "note",
+   "title": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
+   "ctx": "Asked to \"come up with a five-digit number\" and score guesses in Bulls-and-Cows (Mastermind-style feedback such as +2 -1), conversational assistants fail at a task that is trivial for a person. In five games in ChatGPT Voice, the assistant claimed to have chosen a number every time, contradicted its own answers in all five (first at turns 4-7), rejected a guess that was the only number still consistent with everything it had said, and at the end either named a number that contradicted most of it",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.36717v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-11-30T05:00:26.242Z",
+   "tier": "B",
+   "itemTs": "2026-11-26T23:10:21.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-01vq3cu",
    "pri": 18,
@@ -2240,198 +2430,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0t2drtj",
-   "pri": 45,
-   "kind": "note",
-   "title": "The Dual-Tier Sentiment Framework: Scalable Multimodal UX Attribution in Web Search",
-   "ctx": "Sustaining user experience (UX) quality in large-scale web search requires scalable evaluation. Traditional surveys are slow and bottleneck rapid A/B testing, while automated metrics often lack the granularity to diagnose visual-spatial UX anomalies. To address this, we introduce the Dual-Tier Sentiment Framework, a novel industrial architecture for automated UX attribution. Tier 1 (Macro System) acts as a scalable user sentiment regression detector, utilizing a fine-tuned encoder-decoder LLM (b",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.27899v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-23T06:00:26.694Z",
-   "tier": "B",
-   "itemTs": "2026-11-20T17:38:26.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0vol50b",
-   "pri": 45,
-   "kind": "note",
-   "title": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
-   "ctx": "Business data systems must determine whether records refer to the same entity and retrieve records satisfying requests whose decisive properties are implicit. As agents act on these records, both tasks require auditable reasons. Dense embeddings perform well but offer opaque coordinates, cannot be filtered by meaning, and require corpus re-encoding to add new properties. We propose interpretable embeddings built from decision columns: each column stores a decision model's calibrated answer to a ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.27910v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-23T06:00:26.694Z",
-   "tier": "B",
-   "itemTs": "2026-11-20T17:48:55.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0ziidlg",
-   "pri": 45,
-   "kind": "note",
-   "title": "SUAF: Spectral Universal Advantage Features for Zero-Shot Policy Improvement",
-   "ctx": "Reward-independent representations enable reinforcement learning agents to reuse knowledge across tasks, but limited representation capacity raises three fundamental questions: what statistical dependence should these representations capture, which components of that dependence should be retained for policy improvement, and how does discarding the remaining components affect decision-making? We address these questions through canonical dependence analysis. For a reference policy, we construct an",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.27919v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-23T06:00:26.694Z",
-   "tier": "B",
-   "itemTs": "2026-11-20T17:53:21.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0gl4kzl",
-   "pri": 45,
-   "kind": "note",
-   "title": "Decision Models for Multilingual Emotion Classification: A Comparative Study Against LLMs and Encoders",
-   "ctx": "Decision models receive a question with a closed list of answers and return a probability for each answer instead of free text. They promise low latency and robustness to prompt wording, but no study has compared several of them with fine-tuned encoders across languages. We ask whether systems used without training on labelled data (zero-shot) can replace fine-tuning, and what the decision format adds over a general-purpose large language model (LLM). We compare three decision models (Jev, OpenA",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.27721v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-23T04:30:26.924Z",
-   "tier": "B",
-   "itemTs": "2026-11-20T15:24:05.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0hy16ft",
-   "pri": 45,
-   "kind": "note",
-   "title": "Abstract What Varies, Reuse Longer Patterns: Efficient Offline Chain-of-Thought Compression",
-   "ctx": "Offline chain-of-thought (CoT) compression creates shorter supervision for efficient reasoning, but per-example compressors repeatedly process similar expressions across traces, wasting compressor budget. Methods that reuse identical text across examples miss longer shared expressions when names, numbers, or formulas change from one question to another. We introduce CRAFT, which abstracts problem-specific details into slots to uncover partially lexicalized expression templates (PLETs) and cluste",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.27710v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-23T04:30:26.924Z",
-   "tier": "B",
-   "itemTs": "2026-11-20T15:13:43.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0pxh7en",
-   "pri": 45,
-   "kind": "note",
-   "title": "Can Vision-Language Models Synthesize Executable Game-Playing Programs?",
-   "ctx": "Recent advances in vision-language models (VLMs) have endowed multimodal agents with increasingly strong visual perception and long-horizon reasoning capabilities, making VLM-based autonomous game playing feasible. Existing game benchmarks primarily evaluate whether an agent can select appropriate actions from the current visual state across different scenarios and games. However, most of them adopt a step-by-step interaction paradigm where the current visual observation is sent to the agent bef",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.27741v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-23T04:30:26.924Z",
-   "tier": "B",
-   "itemTs": "2026-11-20T15:36:12.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-15jqwmb",
-   "pri": 45,
-   "kind": "note",
-   "title": "When Are Images Needed in Multimodal Machine Translation? Text-Only Routing for On-Demand Visual Context",
-   "ctx": "Image-guided multimodal machine translation (MMT) leverages visual context to resolve translation-relevant uncertainty. However, prevailing systems either process images unconditionally or apply gating only after visual encoding, leaving redundant visual computation unavoidable. To mitigate this computational overhead, routing decisions must rely on a pre-visual source signal. Crucially, surface-level ambiguity does not equate to visual dependence, as intra-sentence textual context often suffice",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.27712v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-23T04:30:26.924Z",
-   "tier": "B",
-   "itemTs": "2026-11-20T15:15:54.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-040m6tx",
-   "pri": 45,
-   "kind": "note",
-   "title": "EDAGoat: An EDA-Aware Agent for Project-Level GPU Optimization",
-   "ctx": "GPU acceleration has transformed electronic design automation (EDA), yet further improving expert-engineered GPU tools still demands substantial manual effort. Automating this work calls for coding agents that can trace bottlenecks across host and device code while preserving correctness and design quality. We introduce EDAGoat, to our knowledge the first EDA-aware GPU optimization agent for this task. Its optimization enhancement (OE) mode guides edits with four cross-project GPU optimization p",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.27196v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-23T03:00:26.553Z",
-   "tier": "B",
-   "itemTs": "2026-11-20T06:31:08.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2472,8 +2470,8 @@
    "slow": 95,
    "daily": 5
   },
-  "routed": 37,
-  "unrouted": 63,
+  "routed": 36,
+  "unrouted": 64,
   "unmappedLaneFamilies": []
  }
 }
