@@ -1,7 +1,139 @@
 {
- "generatedAt": "2026-12-01T03:00:59.041Z",
+ "generatedAt": "2026-12-01T03:30:47.294Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-00j3ryq",
+   "pri": 45,
+   "kind": "note",
+   "title": "Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)",
+   "ctx": "Since DeepSeek-V3.2 introduced DeepSeek Sparse Attention (DSA) in September~2025, dynamic Top-$k$ sparse attention has swept across the open-weight LLM ecosystem (DeepSeek through V4.1, GLM, MiniMax, Qwen, Hunyuan, and Kimi) for its long-context efficiency. Yet since mid-2026, open-source frontier progress has visibly plateaued, opening a widening capability gap behind leading closed-source models. We show that sparse attention imposes a fundamental representational bottleneck. We formulate a ge",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.39147v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T03:30:26.154Z",
+   "tier": "B",
+   "itemTs": "2026-11-28T23:07:06.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "model-switch"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0859omp",
+   "pri": 45,
+   "kind": "note",
+   "title": "A multi-domain physical AI agent for operating energy systems",
+   "ctx": "Energy infrastructure is operated to achieve human objectives, but each objective must be expressed through physical commands specific to each system, and the operating knowledge that determines those commands is built separately for each system. Here we investigate a language-model-based multi-domain physical AI agent that learns from simulated and measured operating records to generate numerical commands together with physical explanations from human-readable states and objectives. One model w",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.39146v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T03:30:26.154Z",
+   "tier": "B",
+   "itemTs": "2026-11-28T23:06:22.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0bpmyzc",
+   "pri": 45,
+   "kind": "note",
+   "title": "When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints",
+   "ctx": "Agentic systems answer a request by composing separately built components, and a guarantee that holds for each component need not hold for their composition when the components draw on a shared, uncertain resource. We study this problem in travel planning, where an itinerary planner, a budget planner and a packing system are each sound alone but together spend one budget. On 2,728 requests over 88 trips, running them in sequence breaks a shared limit for 20.7% of the budgeted requests that have ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.39149v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T03:30:26.154Z",
+   "tier": "B",
+   "itemTs": "2026-11-28T23:08:27.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0e9zcju",
+   "pri": 18,
+   "kind": "note",
+   "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+   "ctx": "Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from one human video demonstration and one prompt. The harness splits the motion into navigation and interaction phases as specified by a pretrained agent, plans the navigation, and aligns each interaction p",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.39194v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T03:30:26.154Z",
+   "tier": "B",
+   "itemTs": "2026-11-29T00:55:22.000Z",
+   "sub": "arXiv cs.AI · introduces \"Agentic Harness\"",
+   "extract": {
+    "ok": true,
+    "chars": 5128,
+    "lead": "Computer Science > Robotics arXiv:2611.39194v1 (cs) [Submitted on 29 Nov 2026] Title: ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video Authors: Junli Ren , Kaixiang Yao , Junfeng Long , Tao Huang , Huayi Wang , Yuxiao Chen , Wenhao Ding , Yan Wang , Wenjie Luo , Boris Ivanovic , Ping Luo , Masayoshi Tomizuka , Pieter Abbeel , Marco Pavone , Yuxin Chen , Ran Tian View a PDF of the paper titled ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video, by Junli Ren and 15 other authors View PDF HTML (experimental) Abstract: Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from one human video demonstration and one prompt. The harness splits the motion into navigation and interaction phases as specified by a pretrained agent, plans the navigation, and aligns each interaction phase with the target object by its affordance and perceived geometry; a frozen whole-body tracker then follows the edited reference. During exe",
+    "truncated": false,
+    "title": "[2611.39194v1] ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+    "fetchedAt": "2026-12-01T03:30:26.154Z",
+    "full": "full/f-arxiv-cs.AI-0e9zcju.txt"
+   },
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0q0eqxa",
+   "pri": 45,
+   "kind": "note",
+   "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
+   "ctx": "As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quantization solvers such as GPTQ calibrate each weight matrix against a corrupted signal: the calibration input observed at any deep layer is the output of the cumulative quantized chain, not a clean full-precision reference. We propose CMPQ (Compensatory Quantization), which reframes the corruption as e",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.39190v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T03:30:26.154Z",
+   "tier": "B",
+   "itemTs": "2026-11-29T00:49:41.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-0119qu2",
    "pri": 45,
@@ -2307,134 +2439,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0yphxsm",
-   "pri": 45,
-   "kind": "note",
-   "title": "MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation",
-   "ctx": "AI agents accumulate conversations, images, and documents through long-term interactions with users. Answering later questions often requires connecting evidence across these records, yet the resulting understanding is rarely retained, allowing mistakes to recur on related questions. Existing multimodal memory methods largely focus on storing and retrieving records, with limited mechanisms for learning from completed tasks and consolidating task-specific experience. We therefore propose MMMem, a",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.30287v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-24T06:00:26.736Z",
-   "tier": "B",
-   "itemTs": "2026-11-23T08:44:23.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-10wi25k",
-   "pri": 45,
-   "kind": "note",
-   "title": "PseuDRAGON: Knowledge-Guided Local LLMs for Financial-Data Pseudonymization in Closed Networks",
-   "ctx": "Staff pseudonymizing financial data in closed networks must interpret abbreviated column names, identify personal information, and choose processing methods. Local language models can assist, but may give different labels for the same input. PseuDRAGON keeps confirmed judgments and corrections outside a fixed model and reuses them through exact-name lookup and learned rules. For expert review, the workflow searches institutional policy, national privacy law, then international sources. Across 92",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.30353v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-24T06:00:26.736Z",
-   "tier": "B",
-   "itemTs": "2026-11-23T09:24:48.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-097tvi6",
-   "pri": 45,
-   "kind": "note",
-   "title": "When Does Fine-Tuning Beat Prompting for Qiskit-to-CUDA-Q Translation? An Execution-Verified Study",
-   "ctx": "Moving quantum code from Qiskit to NVIDIA CUDA-Q is a practical adoption cost that language models are starting to automate. We ask whether a small open model can learn this translation, and how to measure it so that the result can be trusted. Both programs can be executed and their state vectors compared, so a kernel counts as correct only if it prepares the same state as the Qiskit reference (fidelity >= 0.999), with no text matching and no LLM judge. We build a 640-task benchmark with three t",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.29793v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-24T05:00:26.703Z",
-   "tier": "B",
-   "itemTs": "2026-11-22T21:50:27.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0gtzs65",
-   "pri": 45,
-   "kind": "note",
-   "title": "A Cascaded Framework with a Cross-Attention-Guided Mamba-CNN Model for Pre- and Post-Treatment Glioma Segmentation",
-   "ctx": "Accurate glioma segmentation is vital for diagnosis and follow-up, but manual segmentation is time-consuming, subjective, and variable across interpreters. Gliomas are heterogeneous in size, shape, and location. Deep learning has therefore emerged as a potential solution. CNNs excel at local features but may struggle with long-range dependencies, whereas Vision Transformers capture global context efficiently but incur higher computational complexity. Most previous studies focused on pre-treatmen",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.29792v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-24T05:00:26.703Z",
-   "tier": "B",
-   "itemTs": "2026-11-22T21:50:14.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-09u0m1g",
-   "pri": 18,
-   "kind": "note",
-   "title": "Seeing Is Not Acting: WARD Diagnoses the Evidence-to-State-to-Action Gap in Longitudinal Clinical Agents",
-   "ctx": "Large language models for longitudinal clinical care must revise their assessments and actions as patient information accumulates. However, benchmarks centered on isolated responses or final task outcomes provide limited insight into intermediate failures in evidence use, state updating, and action selection. We introduce WARD, a benchmark for evaluating how clinical agents translate accumulating evidence into patient-state judgments and timely, safe actions. WARD comprises 4,560 clinical tasks ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.29243v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-24T04:00:27.215Z",
-   "tier": "B",
-   "itemTs": "2026-11-22T05:30:24.000Z",
-   "sub": "arXiv cs.AI · introduces \"Action Gap\"",
-   "extract": {
-    "ok": true,
-    "chars": 4631,
-    "lead": "Computer Science > Computation and Language arXiv:2611.29243v1 (cs) [Submitted on 22 Nov 2026] Title: Seeing Is Not Acting: WARD Diagnoses the Evidence-to-State-to-Action Gap in Longitudinal Clinical Agents Authors: Chao Ding , Yidong Jiang , Junzhi Ning , Juncheng Wu , Yuhan Wang , Renjie Lu , Minjia Yuan , Gaopeng Wang , Liyang Wang , Pengcheng Chen , Dong Yin , Meiping Wang , Jinru Ding , Yuyin Zhou View a PDF of the paper titled Seeing Is Not Acting: WARD Diagnoses the Evidence-to-State-to-Action Gap in Longitudinal Clinical Agents, by Chao Ding and 13 other authors View PDF HTML (experimental) Abstract: Large language models for longitudinal clinical care must revise their assessments and actions as patient information accumulates. However, benchmarks centered on isolated responses or final task outcomes provide limited insight into intermediate failures in evidence use, state updating, and action selection. We introduce WARD, a benchmark for evaluating how clinical agents translate accumulating evidence into patient-state judgments and timely, safe actions. WARD comprises 4,560 clinical tasks across seven clinical output domains, organized into 240 checkpoints from 40 longitu",
-    "truncated": false,
-    "title": "[2611.29243v1] Seeing Is Not Acting: WARD Diagnoses the Evidence-to-State-to-Action Gap in Longitudinal Clinical Agents",
-    "fetchedAt": "2026-11-24T04:00:27.215Z",
-    "full": "full/f-arxiv-cs.AI-09u0m1g.txt"
-   },
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2475,8 +2479,8 @@
    "slow": 97,
    "daily": 3
   },
-  "routed": 34,
-  "unrouted": 66,
+  "routed": 36,
+  "unrouted": 64,
   "unmappedLaneFamilies": []
  }
 }
