@@ -1,7 +1,103 @@
 {
- "generatedAt": "2026-12-01T07:00:54.655Z",
+ "generatedAt": "2026-12-01T07:30:31.199Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-00tcbhg",
+   "pri": 45,
+   "kind": "note",
+   "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+   "ctx": "Science records the world in many modalities beyond language, from brain activity to physical simulations, and self-supervised encoders learn rich representations of them. Understanding what these encoders learn requires reasoning in language, but multimodal reasoning relies on large amounts of paired data that most modalities will never have. We introduce \\emph{Platonic Reasoning}, which lets a language model reason about a modality without training any network on paired data. Platonic Reasonin",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.41696v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T07:30:26.169Z",
+   "tier": "B",
+   "itemTs": "2026-11-30T17:31:59.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0b9tnva",
+   "pri": 45,
+   "kind": "note",
+   "title": "HoloMotion-2 Technical Report",
+   "ctx": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language. However, mapping such under-specified commands to physically viable w",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.41643v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T07:30:26.169Z",
+   "tier": "B",
+   "itemTs": "2026-11-30T17:05:10.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0w17ybx",
+   "pri": 45,
+   "kind": "note",
+   "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+   "ctx": "Large language model (LLM) agents that call external tools are increasingly proposed for manufacturing decision support, yet little is known about how reliably they orchestrate an existing monitoring pipeline, how they fail, and what they cost. We present a process-agnostic evaluation harness that wraps a fixed monitoring model in a tool interface and grades answers by exact match against a reference computed from that model, so that failures are attributed to the agent's orchestration rather th",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.41691v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T07:30:26.169Z",
+   "tier": "B",
+   "itemTs": "2026-11-30T17:29:27.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-12fzxxm",
+   "pri": 45,
+   "kind": "note",
+   "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
+   "ctx": "Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. However, even when video LLMs identify the correct event order in comparative question answering, they can still fail when judging standalone claims. We investigate this discrepancy through representation probing and score decomposition. Although temporal information is partially acc",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2611.41711v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-01T07:30:26.169Z",
+   "tier": "B",
+   "itemTs": "2026-11-30T17:40:11.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-01124lt",
    "pri": 45,
@@ -2330,107 +2426,11 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0cbdu7n",
-   "pri": 45,
-   "kind": "note",
-   "title": "Efficient Video Retrieval Augmented Generation via Token Allocation",
-   "ctx": "Efficient long-video understanding requires identifying relevant evidence while minimizing the tokens processed by vision-language models (VLMs). Existing video retrieval-augmented generation (RAG) methods rely on frame selection and token compression, but overlook how much each additional token is worth. We introduce Lembas, a plug-and-play framework that formulates video RAG as a token allocation problem over frames and subtitles under a shared budget. Our key insight is that the value of a to",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.32938v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-25T05:00:27.014Z",
-   "tier": "B",
-   "itemTs": "2026-11-24T16:43:31.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0opkmhh",
-   "pri": 45,
-   "kind": "note",
-   "title": "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving",
-   "ctx": "Large language model (LLM) serving engines offload the key/value (KV) cache from GPU memory to host DRAM and SSD so multi-turn and agent requests can reuse prompt prefixes. Capacity then limits service at two levels: external tiers govern prefix reuse before eviction, while the GPU KV pool bounds concurrent long requests, and lossy compression alters KV values and outputs. LoomKV brings lossless KV compression to both external tiers (tier mode) and the GPU pool (pool mode) on an unmodified engin",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.32954v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-25T05:00:27.014Z",
-   "tier": "B",
-   "itemTs": "2026-11-24T16:54:37.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0sl74w4",
-   "pri": 45,
-   "kind": "note",
-   "title": "Beyond Expected Value: PPO with Distributional Critics for Systematic Conservation Planning",
-   "ctx": "Systematic conservation planning must allocate limited protection budgets sequentially under ecological and climatic uncertainty. Static tools cannot adapt as conditions change, and policies optimised only for expected outcomes can fail on the worst-case trajectories climate change makes increasingly likely. CAPTAIN was the first framework to cast this as sequential reinforcement learning, but its gradient-free Evolution Strategies (ES) optimiser lacks per-timestep credit assignment. We replace ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.32948v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-25T05:00:27.014Z",
-   "tier": "B",
-   "itemTs": "2026-11-24T16:52:05.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-09ct40v",
-   "pri": 18,
-   "kind": "note",
-   "title": "The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows",
-   "ctx": "An agent can spend almost as much deciding what to do as doing it. In our documentation workflow, control-flow routing accounts for 42.5% of baseline reference cost on the initial task. Lower token prices alone do not solve this control-flow tax: inexpensive general-purpose routers can trigger additional calls to the expensive generator. We evaluate a heterogeneous architecture in which Jev, a specialized System 1 decision model, controls finite actions while Sol generates documents. Across four",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.32365v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-25T03:30:26.757Z",
-   "tier": "B",
-   "itemTs": "2026-11-24T10:36:06.000Z",
-   "sub": "arXiv cs.AI · introduces \"Flow Tax\"",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
-  "lastClickAt": 1795922155882,
-  "total": 36,
+  "lastClickAt": 1796110008494,
+  "total": 37,
   "byId": {
    "f-test-1": 1,
    "f-glm53": 1,
@@ -2457,8 +2457,8 @@
    "f-arxiv-cs.AI-14l42m5": 1,
    "f-arxiv-cs.AI-0tn58h7": 1,
    "2026-09-16:gemini-38-live:4": 1,
-   "2026-09-15:gemini-cli-buildfile:1": 2,
-   "2026-09-16:gemini-38-live:2": 1
+   "2026-09-16:gemini-38-live:2": 1,
+   "2026-09-15:gemini-cli-buildfile:1": 3
   }
  },
  "editorial": {
