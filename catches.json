@@ -1,7 +1,32 @@
 {
- "generatedAt": "2026-12-02T03:30:32.661Z",
+ "generatedAt": "2026-12-02T04:00:32.349Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-status-1a5jcmp",
+   "pri": 33,
+   "kind": "note",
+   "title": "Degraded performance on claude.ai and platform.claude.com",
+   "ctx": "Dec 2 , 03:56 UTC Investigating - We are investigating reports of delays in applying purchased credits affecting claude.ai and platform.claude.com. Some customers may remain blocked from usage after purchasing credits. We will provide an update as soon as possible.",
+   "acts": [
+    {
+     "label": "Open",
+     "href": "https://status.claude.com/incidents/fm226sc92blq",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-status",
+   "detectedAt": "2026-12-02T04:00:26.181Z",
+   "tier": "A",
+   "itemTs": "2026-12-02T03:56:57.000Z",
+   "sub": "anthropic-status",
+   "clock": "daily",
+   "questions": [
+    "model-switch"
+   ]
+  },
   {
    "id": "f-arxiv-cs.AI-00g38t9",
    "pri": 45,
@@ -2391,41 +2416,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0jx001r",
-   "pri": 18,
-   "kind": "note",
-   "title": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
-   "ctx": "Agents built on frontier language models are expensive. At every step, the frontier model re-reads its entire context and executes every subtask regardless of its difficulty. This paper explores the simple thesis that much of this cost can be removed by delegating easy subtasks to a small language model, or SLM, that runs on hardware one already owns. To test it, we build Delegent, a simple and effective agent harness built on Claude Code, in which the frontier model stays in charge of every tas",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.33098v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-25T06:00:27.005Z",
-   "tier": "B",
-   "itemTs": "2026-11-24T18:34:40.000Z",
-   "sub": "arXiv cs.AI · introduces \"Agent Harness\"",
-   "extract": {
-    "ok": true,
-    "chars": 4413,
-    "lead": "Computer Science > Artificial Intelligence arXiv:2611.33098v1 (cs) [Submitted on 24 Nov 2026] Title: Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance Authors: Lingwei Gu , Jimmy Lin View a PDF of the paper titled Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance, by Lingwei Gu and 1 other authors View PDF HTML (experimental) Abstract: Agents built on frontier language models are expensive. At every step, the frontier model re-reads its entire context and executes every subtask regardless of its difficulty. This paper explores the simple thesis that much of this cost can be removed by delegating easy subtasks to a small language model, or SLM, that runs on hardware one already owns. To test it, we build Delegent, a simple and effective agent harness built on Claude Code, in which the frontier model stays in charge of every task but hands focused subtasks, such as investigating code, running tests, and searching a corpus, to SLM subagents. Existing approaches such as cascades and model routers usually choose which model executes the entire task, whereas in Delegent, the frontier model always leads the execution and dele",
-    "truncated": false,
-    "title": "[2611.33098v1] Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
-    "fetchedAt": "2026-11-25T06:00:27.005Z",
-    "full": "full/f-arxiv-cs.AI-0jx001r.txt"
-   },
-   "clock": "slow",
-   "questions": [
-    "model-switch",
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2463,8 +2453,8 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 98,
-   "daily": 2
+   "daily": 3,
+   "slow": 97
   },
   "routed": 34,
   "unrouted": 66,
