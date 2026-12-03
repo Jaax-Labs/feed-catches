@@ -1,7 +1,62 @@
 {
- "generatedAt": "2026-12-03T03:00:40.525Z",
+ "generatedAt": "2026-12-03T03:30:36.769Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-news-0vkhja7",
+   "pri": 6,
+   "kind": "note",
+   "title": "Anthropic — Joint statement post quantum cryptography",
+   "ctx": "Anthropic is the largest single hop-0 surface in the cascade study (6 of 40). A new slug on this page is day-zero.",
+   "acts": [
+    {
+     "label": "Open announcement",
+     "href": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-news",
+   "detectedAt": "2026-12-03T03:30:26.170Z",
+   "tier": "A",
+   "itemTs": null,
+   "sub": "anthropic.com/news · hop 0",
+   "extract": {
+    "ok": true,
+    "chars": 471,
+    "lead": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
+    "truncated": false,
+    "title": "Joint statement on transition to post-quantum cryptography \\ Anthropic",
+    "fetchedAt": "2026-12-03T03:30:26.170Z",
+    "full": "full/f-anthropic-news-0vkhja7.txt"
+   },
+   "clock": "daily",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-00c5yoc",
+   "pri": 45,
+   "kind": "note",
+   "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+   "ctx": "Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments. Human egocentric videos often capture more diverse, flexible, and natural interactions than robot manipulation videos collected in controlled environments, and may therefore provide a particularly effective source of experience for world modeling. The key challenge is to bridge embodiments through a shared representation. A human is one embodiment among m",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.03019v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-03T03:30:26.170Z",
+   "tier": "B",
+   "itemTs": "2026-12-02T02:38:17.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-02zh32e",
    "pri": 45,
@@ -2365,57 +2420,6 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-anthropic-status-124j7y2",
-   "pri": 33,
-   "kind": "note",
-   "title": "Elevated errors for multiple models",
-   "ctx": "Nov 25 , 05:32 UTC Resolved - We have identified an issue which affected Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, Claude Sonnet 5.5 and Claude Haiku 5.5 from 20:52 PT on November 24 / 04:52 UTC on November 25 to 21:16 PT on November 24 / 05:16 UTC on November 25, resulting in elevated errors. This issue has been resolved.",
-   "acts": [
-    {
-     "label": "Open",
-     "href": "https://status.claude.com/incidents/yl30wkjblcm6",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "anthropic-status",
-   "detectedAt": "2026-11-25T06:00:27.005Z",
-   "tier": "A",
-   "itemTs": "2026-11-25T05:32:26.000Z",
-   "sub": "anthropic-status",
-   "clock": "daily",
-   "questions": [
-    "model-switch"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0057ige",
-   "pri": 45,
-   "kind": "note",
-   "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
-   "ctx": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what LLM coding agents need to build such hardware correctly. Agents implement quantized Qwen3.5, Gemma 3, Gemma 4, and Llama 3.2 decoders in synthesizable register-transfer-level (RTL) code against an executable integer reference that specifies th",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.33093v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-25T06:00:27.005Z",
-   "tier": "B",
-   "itemTs": "2026-11-24T18:28:41.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "model-switch",
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2453,11 +2457,11 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 97,
-   "daily": 3
+   "daily": 3,
+   "slow": 97
   },
-  "routed": 34,
-  "unrouted": 66,
+  "routed": 32,
+  "unrouted": 68,
   "unmappedLaneFamilies": []
  }
 }
