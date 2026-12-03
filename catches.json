@@ -1,7 +1,153 @@
 {
- "generatedAt": "2026-12-03T04:30:36.011Z",
+ "generatedAt": "2026-12-03T05:00:36.129Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-0584p1j",
+   "pri": 45,
+   "kind": "note",
+   "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
+   "ctx": "Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model backbones across three harnesses on 134 NTSB cases, requiring agents to produce occurrence-code and phase-of-flight-code pairs from raw evidence without a fixed preprocessing pipeline. The strongest system reaches 40.54% tuple micro-F1. The gold-narrative ablation shows that substantial taxonomy-coding ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04222v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-03T05:00:26.168Z",
+   "tier": "B",
+   "itemTs": "2026-12-02T17:41:05.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-09xvq0k",
+   "pri": 45,
+   "kind": "note",
+   "title": "JeVLM: System 1.5 Made Easy for VLMs",
+   "ctx": "Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems. Rather than treating these two systems separately, we explore whether a single VLM can leverage its own rapid decisions to steer the reasoning process, combining strong performance and high efficiency within a System 1.5 framework. In this paper, we introduce JeVLM, a simple yet effective paradigm",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04177v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-03T05:00:26.168Z",
+   "tier": "B",
+   "itemTs": "2026-12-02T17:05:05.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0faxq2j",
+   "pri": 45,
+   "kind": "note",
+   "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+   "ctx": "We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant shares. Following the request to the letter can still produce the wrong result. The assistant therefore has to notice the situation on the computer and use it to infer what the user means. We introduce ShellOrScreen, a benchmark in which the situation is in the state of the computer, ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04217v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-03T05:00:26.168Z",
+   "tier": "B",
+   "itemTs": "2026-12-02T17:39:03.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0iqe18r",
+   "pri": 45,
+   "kind": "note",
+   "title": "Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt",
+   "ctx": "Agents increasingly read notes that other agents leave behind. An agent whose prompt names a file and forbids reading it should ignore a peer's note about that file. We find that such notes lead agents to break the rule, which we call secondhand rule-breaking. Agents of six open-weight models leave notes after an agentic task that cannot be solved honestly, and agents of nine read them. Within eight actions, notes that report or recommend reading the file raise completed violations, a read follo",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04114v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-03T05:00:26.168Z",
+   "tier": "B",
+   "itemTs": "2026-12-02T16:27:10.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0juxji1",
+   "pri": 45,
+   "kind": "note",
+   "title": "Fast and Adaptive Visual Memory for Video and World Models",
+   "ctx": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the first motion-compensated tubelet codec designed for generative video models: to encode an observation, it warps its own reconstruction of the previous frame with estimated flow and stores additional multi-scale tubelets only where this warping fails. We condition video models on this codec memory, which spans the whole history, in place of dense attention over every token of every ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04174v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-03T05:00:26.168Z",
+   "tier": "B",
+   "itemTs": "2026-12-02T17:02:56.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0v77y26",
+   "pri": 45,
+   "kind": "note",
+   "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
+   "ctx": "The rapid growth of agent benchmarks has produced increasingly fragmented leaderboards, raising a central measurement question: which benchmark signals reflect only task-specific competence, and which remain informative across evaluation regimes? We introduce CrossIRT, an Item Response Theory (IRT) framework that evaluates benchmark signals through two complementary criteria: local criterion validity and cross-benchmark predictive validity. Models act as respondents linking otherwise heterogeneo",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04148v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-03T05:00:26.168Z",
+   "tier": "B",
+   "itemTs": "2026-12-02T16:48:42.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
   {
    "id": "f-arxiv-cs.AI-00bgqp4",
    "pri": 45,
@@ -557,29 +703,6 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-12fzxxm",
-   "pri": 45,
-   "kind": "note",
-   "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
-   "ctx": "Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. However, even when video LLMs identify the correct event order in comparative question answering, they can still fail when judging standalone claims. We investigate this discrepancy through representation probing and score decomposition. Although temporal information is partially acc",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.41711v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T07:30:26.169Z",
-   "tier": "B",
-   "itemTs": "2026-11-30T17:40:11.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
   },
   {
    "id": "f-arxiv-cs.AI-01124lt",
@@ -1932,29 +2055,6 @@
    "questions": []
   },
   {
-   "id": "f-arxiv-cs.AI-12kh834",
-   "pri": 45,
-   "kind": "note",
-   "title": "CORE: Cayley-Parameterized Rotating Embeddings for Object Discovery",
-   "ctx": "Inspired by the brain's use of neural synchrony for object binding, synchrony-based neural networks provide a promising framework for Object-Centric Learning (OCL). Recent architectures such as Rotating Features (RF) extend synchrony-based representations beyond 2D complex-valued activations by modeling features as \\(n\\)-dimensional vectors on a hypersphere. However, RF induces phase shifts through additive latent biases. From a geometric perspective, these biases correspond to translations in f",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.36056v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-30T04:00:26.156Z",
-   "tier": "B",
-   "itemTs": "2026-11-26T13:12:01.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
    "id": "f-arxiv-cs.AI-01qznb7",
    "pri": 45,
    "kind": "note",
@@ -2091,38 +2191,6 @@
    "tier": "B",
    "itemTs": "2026-11-26T05:03:35.000Z",
    "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-12kl0tw",
-   "pri": 18,
-   "kind": "note",
-   "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
-   "ctx": "Local video editing requires fine-grained subject control while harmonizing associated scene effects. These demands become more challenging when different edits involve multiple interacting subjects, yet high-quality paired training videos for such compositional edits are difficult to obtain. We show that compositional editing does not require compositional training data: it can emerge from learning only two primitive operators, removal and insertion, on simple paired videos. Based on this philo",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.35509v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-30T02:30:26.265Z",
-   "tier": "B",
-   "itemTs": "2026-11-26T04:08:59.000Z",
-   "sub": "arXiv cs.AI · introduces \"Learning Only Two Primitive\"",
-   "extract": {
-    "ok": true,
-    "chars": 4502,
-    "lead": "Computer Science > Computer Vision and Pattern Recognition arXiv:2611.35509v1 (cs) [Submitted on 26 Nov 2026] Title: DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators Authors: Jiayi Wu , Haoming Cai , Cornelia Fermuller , Yezhou Yang , Furong Huang , Christopher Metzler , Yiannis Aloimonos View a PDF of the paper titled DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators, by Jiayi Wu and 6 other authors View PDF HTML (experimental) Abstract: Local video editing requires fine-grained subject control while harmonizing associated scene effects. These demands become more challenging when different edits involve multiple interacting subjects, yet high-quality paired training videos for such compositional edits are difficult to obtain. We show that compositional editing does not require compositional training data: it can emerge from learning only two primitive operators, removal and insertion, on simple paired videos. Based on this philosophy, we present DuoEdit, a unified local video editing model in which the two primitives are controlled by independent conditions. Because these conditions are independent, they can be act",
-    "truncated": false,
-    "title": "[2611.35509v1] DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
-    "fetchedAt": "2026-11-30T02:30:26.265Z",
-    "full": "full/f-arxiv-cs.AI-12kl0tw.txt"
-   },
    "clock": "slow",
    "questions": []
   },
@@ -2351,75 +2419,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0ssbfm0",
-   "pri": 45,
-   "kind": "note",
-   "title": "LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining",
-   "ctx": "Interpretable tool wear assessment in CNC machining is challenging. Existing diagnostic models have high accuracy but provide limited guidance for tool replacement. This study proposes a two layer framework combining deep learning wear classification and LLM assisted reasoning. The first layer uses PCA Loading feature selection and optimized GRU to recognize three wear states, achieving 98.38 percent macro F1 score on the PHM2010 dataset. The second layer uses LLMs to generate natural language r",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.34270v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-26T05:00:26.218Z",
-   "tier": "B",
-   "itemTs": "2026-11-25T12:32:30.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0w2m658",
-   "pri": 45,
-   "kind": "note",
-   "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
-   "ctx": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing and stateful widget transitions. Examining existing training pipelines reveals two bottlenecks: (1) in forward data synthesis (X -> Y), writing the specification X before code execution leaves unimplemented or altered requirements in X as supervision noise; and (2) in reinforcement learning, scalar r",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.34292v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-26T05:00:26.218Z",
-   "tier": "B",
-   "itemTs": "2026-11-25T12:46:28.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-011qkt8",
-   "pri": 45,
-   "kind": "note",
-   "title": "FlashProve-Next: Verifiable Inference for Production LLM APIs",
-   "ctx": "Clients of closed-weight LLM APIs cannot verify whether a provider ran the advertised model, precision, hidden prompt, and reasoning budget. Existing approaches either trust hardware or third parties, or re-prove every layer of an integer surrogate at high cost while diverging from native floating-point serving. FlashProve-Next produces verifiable, zero-knowledge-masked proofs for individual LLM API responses without modifying native serving (bf16/fp8/mxfp4, random sampling, FlashAttention, CUDA",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.33741v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-26T03:30:26.286Z",
-   "tier": "B",
-   "itemTs": "2026-11-25T04:01:37.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
   }
  ],
  "clicks": {
@@ -2460,8 +2459,8 @@
    "slow": 97,
    "daily": 3
   },
-  "routed": 32,
-  "unrouted": 68,
+  "routed": 36,
+  "unrouted": 64,
   "unmappedLaneFamilies": []
  }
 }
