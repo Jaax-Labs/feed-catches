@@ -1,7 +1,160 @@
 {
- "generatedAt": "2026-12-04T02:30:33.766Z",
+ "generatedAt": "2026-12-04T03:00:51.687Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-04q7r1w",
+   "pri": 45,
+   "kind": "note",
+   "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+   "ctx": "LLM-driven program search has produced strong scientific and engineering results. Its outcome depends on three inputs, the model that proposes changes, the search method that selects parents, and the compute budget. Earlier works mostly vary one input at a time and use different computational cost units, tasks and scoring, so they cannot show how to divide a budget among them. We present, to our knowledge, the most thorough controlled evaluation of all three, spanning 20 tasks in six domains, se",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04951v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-04T03:00:26.269Z",
+   "tier": "B",
+   "itemTs": "2026-12-03T04:18:09.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0crr8w7",
+   "pri": 45,
+   "kind": "note",
+   "title": "GeoProblem Factory: A Visual Interaction System for Solvable and Controllable Geometric Problem Generation by Leveraging Symbolic Deduction Engine",
+   "ctx": "We propose a novel system, GeoProblem Factory, designed to effectively generate high-quality geometry problems for intelligent education. The system enables to efficiently produce batches of geometry problems for teachers and students, either to save time and manual effort or to support personalized learning. Generating geometry problems is particularly challenging, as it requires ensuring both solvability and controllability from a pedagogical perspective. To address these issues, we adopt a st",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04943v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-04T03:00:26.269Z",
+   "tier": "B",
+   "itemTs": "2026-12-03T04:05:21.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0fcm18n",
+   "pri": 45,
+   "kind": "note",
+   "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+   "ctx": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04936v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-04T03:00:26.269Z",
+   "tier": "B",
+   "itemTs": "2026-12-03T04:01:32.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0jouedq",
+   "pri": 45,
+   "kind": "note",
+   "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+   "ctx": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for c",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04935v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-04T03:00:26.269Z",
+   "tier": "B",
+   "itemTs": "2026-12-03T04:01:12.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0owxj3b",
+   "pri": 45,
+   "kind": "note",
+   "title": "Glance: Visualising Reddit with Topics Over Time",
+   "ctx": "As more and more information is collected on the internet, it gets harder to keep up with all the news, developments and discussions pouring in across a multitude of domains including technology, politics, health, sports, etc. and follow a topic of interest. It is even harder to translate that information into valuable insights. With Glance, our motive is to detect and keep track of emerging topics on Reddit, while extracting more useful and hidden information by leveraging user feedback and oth",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04910v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-04T03:00:26.269Z",
+   "tier": "B",
+   "itemTs": "2026-12-03T03:31:16.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0zhrynu",
+   "pri": 18,
+   "kind": "note",
+   "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+   "ctx": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.04874v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-04T03:00:26.269Z",
+   "tier": "B",
+   "itemTs": "2026-12-03T02:58:18.000Z",
+   "sub": "arXiv cs.AI · introduces \"Academic Compute\"",
+   "extract": {
+    "ok": true,
+    "chars": 5091,
+    "lead": "Computer Science > Artificial Intelligence arXiv:2612.04874v1 (cs) [Submitted on 3 Dec 2026] Title: TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute Authors: Zaid Khan , Joykirat Singh , Runchu Tian , Justin Chih-Yao Chen , Akshay Nambi , Hyunji Lee , Elias Stengel-Eskin , Mohit Bansal View a PDF of the paper titled TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute, by Zaid Khan and 7 other authors View PDF HTML (experimental) Abstract: Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of learnable tasks and replaces tasks as the model impro",
+    "truncated": false,
+    "title": "[2612.04874v1] TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+    "fetchedAt": "2026-12-04T03:00:26.269Z",
+    "full": "full/f-arxiv-cs.AI-0zhrynu.txt"
+   },
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
   {
    "id": "f-arxiv-cs.AI-0535fpb",
    "pri": 45,
@@ -2264,159 +2417,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0xtb1c5",
-   "pri": 45,
-   "kind": "note",
-   "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
-   "ctx": "Large language models are increasingly used to explain legal and contractual information, but standard evaluations centred on answer accuracy can miss failures that are consequential in high-stakes settings. In lease interpretation, a response may appear correct while relying on inapplicable legal material, unsupported evidence, or an inappropriate decision to answer. We present an evaluation framework that characterises trustworthiness along three dimensions: legal correctness, evidence integri",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.35494v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-30T02:30:26.265Z",
-   "tier": "B",
-   "itemTs": "2026-11-26T03:56:20.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-10m910t",
-   "pri": 45,
-   "kind": "note",
-   "title": "Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning",
-   "ctx": "Capability unlearning in large language models faces a fundamental tension: removing a targeted capability deeply enough to resist recovery while preserving unrelated functionality. Existing methods largely treat unlearning as an optimization problem, modifying broad parameter regions without accounting for how capabilities are represented and executed. We instead formulate capability unlearning as a causal-geometric intervention problem, asking where a capability is causally mediated, what repr",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.35555v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-30T02:30:26.265Z",
-   "tier": "B",
-   "itemTs": "2026-11-26T05:03:35.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-anthropic-status-0wge5ib",
-   "pri": 33,
-   "kind": "note",
-   "title": "Degraded performance for Claude Fable 5.2",
-   "ctx": "Nov 27 , 10:49 UTC Resolved - The issue affecting claude.ai has been resolved. Impact occurred from 02:20 PT / 10:20 UTC to 02:40 PT / 10:40 UTC. Nov 27 , 10:40 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Nov 27 , 10:34 UTC Update - We have identified the cause of elevated errors on requests to Claude Fable 5.2 and are workin",
-   "acts": [
-    {
-     "label": "Open",
-     "href": "https://status.claude.com/incidents/0x1yvzkfmmxj",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "anthropic-status",
-   "detectedAt": "2026-11-27T11:00:26.204Z",
-   "tier": "A",
-   "itemTs": "2026-11-27T10:49:33.000Z",
-   "sub": "anthropic-status",
-   "extract": {
-    "ok": true,
-    "fromFeed": true,
-    "chars": 607,
-    "lead": "Nov 27 , 10:49 UTC Resolved - The issue affecting claude.ai has been resolved. Impact occurred from 02:20 PT / 10:20 UTC to 02:40 PT / 10:40 UTC. Nov 27 , 10:40 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Nov 27 , 10:34 UTC Update - We have identified the cause of elevated errors on requests to Claude Fable 5.2 and are working on a fix. We will provide an update as soon as possible. Nov 27 , 10:34 UTC Identified - We are investigating elevated errors on requests to Claude Fable 5.2. We will provide an update as soon as possible.",
-    "truncated": false,
-    "fetchedAt": "2026-11-27T11:00:26.204Z",
-    "full": "full/f-anthropic-status-0wge5ib.txt"
-   },
-   "clock": "daily",
-   "questions": [
-    "model-switch"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-09ddx0r",
-   "pri": 45,
-   "kind": "note",
-   "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
-   "ctx": "Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead to faster VLA policies without an additional speed-selection module at deployment. Several offline speedup methods have focused on identifying segments that require less precision and assigning predefined speedup factors to the segments. However, even within a single segment, a speedup factor suitable for steady motion may be too high when p",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.34864v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-26T05:30:26.168Z",
-   "tier": "B",
-   "itemTs": "2026-11-25T18:30:43.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0bp90dp",
-   "pri": 45,
-   "kind": "note",
-   "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
-   "ctx": "Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce Delta Residue Attribution (DRA), which replays agent trajectories, traces every block (unit) of the final patch to the step that wrote it, reverts each unit, and reruns the task tests to decide whether the unit is needed. We apply DRA to 7,660 resolved GitHub Copilot CLI trajectories from 18 frontier ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.34875v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-26T05:30:26.168Z",
-   "tier": "B",
-   "itemTs": "2026-11-25T18:37:06.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0gl1xux",
-   "pri": 45,
-   "kind": "note",
-   "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-   "ctx": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is highly sensitive to both the method used to generate attack policies and the level of optimisation applied within that method. This rate ranged from 0.5\\% to 20.8\\% across optimisation levels of a si",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.34934v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-26T05:30:26.168Z",
-   "tier": "B",
-   "itemTs": "2026-11-25T18:59:28.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2454,8 +2454,8 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 97,
-   "daily": 3
+   "slow": 98,
+   "daily": 2
   },
   "routed": 35,
   "unrouted": 65,
