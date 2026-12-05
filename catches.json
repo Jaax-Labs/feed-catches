@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-05T17:00:30.563Z",
+ "generatedAt": "2026-12-05T17:31:11.361Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-news-0d3zdhq",
+   "pri": 6,
+   "kind": "note",
+   "title": "Anthropic — Joint statement cryptography",
+   "ctx": "Anthropic is the largest single hop-0 surface in the cascade study (6 of 40). A new slug on this page is day-zero.",
+   "acts": [
+    {
+     "label": "Open announcement",
+     "href": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-news",
+   "detectedAt": "2026-12-05T17:30:26.265Z",
+   "tier": "A",
+   "itemTs": null,
+   "sub": "anthropic.com/news · hop 0",
+   "extract": {
+    "ok": true,
+    "chars": 2057,
+    "lead": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement . We strongly support the government’s call to speed up the move to post-quantum cryptography— the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography . AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from se",
+    "truncated": false,
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography \\ Anthropic",
+    "fetchedAt": "2026-12-05T17:30:26.265Z",
+    "full": "full/f-anthropic-news-0d3zdhq.txt"
+   },
+   "clock": "daily",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-07gibv1",
    "pri": 45,
@@ -2385,29 +2417,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0uxjyd2",
-   "pri": 45,
-   "kind": "note",
-   "title": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
-   "ctx": "Asked to \"come up with a five-digit number\" and score guesses in Bulls-and-Cows (Mastermind-style feedback such as +2 -1), conversational assistants fail at a task that is trivial for a person. In five games in ChatGPT Voice, the assistant claimed to have chosen a number every time, contradicted its own answers in all five (first at turns 4-7), rejected a guess that was the only number still consistent with everything it had said, and at the end either named a number that contradicted most of it",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.36717v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-11-30T05:00:26.242Z",
-   "tier": "B",
-   "itemTs": "2026-11-26T23:10:21.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
   }
  ],
  "clicks": {
@@ -2445,8 +2454,8 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 98,
-   "daily": 2
+   "daily": 3,
+   "slow": 97
   },
   "routed": 35,
   "unrouted": 65,
