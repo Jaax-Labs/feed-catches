@@ -1,7 +1,85 @@
 {
- "generatedAt": "2026-12-08T04:00:49.434Z",
+ "generatedAt": "2026-12-08T04:30:34.355Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-0se0q65",
+   "pri": 45,
+   "kind": "note",
+   "title": "When Geometry Is Not Enough: Expressivity Limits of Fisher-Metric Gaussian Approximations",
+   "ctx": "Riemannian Laplace approximations can follow a posterior ridge while assigning incorrect probabilities to different parts of it. We ask whether this mismatch can be removed by freely choosing the geodesics' starting point and the tangent Gaussian's mean and covariance under a prescribed regularized Fisher metric. For nontrivial scalar parameterizations and a curved multivariate model, we prove positive Wasserstein gaps in the slope distribution when the observed response is zero and regularizati",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.09160v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-08T04:30:26.171Z",
+   "tier": "B",
+   "itemTs": "2026-12-05T20:30:51.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0ucahny",
+   "pri": 18,
+   "kind": "note",
+   "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+   "ctx": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted (reliability). We call this Marginal-Utility Gating (MUG) and test it on two opposite medical QA benchmarks: MedQA, where retrieval does not help a strong model, and PubMedQA, where gold con",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.09200v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-08T04:30:26.171Z",
+   "tier": "B",
+   "itemTs": "2026-12-05T21:51:16.000Z",
+   "sub": "arXiv cs.AI · introduces \"Context Engineering\"",
+   "extract": {
+    "ok": true,
+    "chars": 4458,
+    "lead": "Computer Science > Computation and Language arXiv:2612.09200v1 (cs) [Submitted on 5 Dec 2026] Title: Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance Authors: Prashanth Kumar Murali View a PDF of the paper titled Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance, by Prashanth Kumar Murali View PDF HTML (experimental) Abstract: Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted (reliability). We call this Marginal-Utility Gating (MUG) and test it on two opposite medical QA benchmarks: MedQA, where retrieval does not help a strong model, and PubMedQA, where gold context adds 17-21 points. Gates based on the model's verbalized confidence or self-consistency fall short of the best fixed policy on at least one benchmark. Admitting context only when it changes the answer, then filtering it and re-answering, is equivalent to the best fixed policy on both (w",
+    "truncated": false,
+    "title": "[2612.09200v1] Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+    "fetchedAt": "2026-12-08T04:30:26.171Z",
+    "full": "full/f-arxiv-cs.AI-0ucahny.txt"
+   },
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0w5v5ti",
+   "pri": 45,
+   "kind": "note",
+   "title": "An EHR foundation model for clinical decision-making in intensive care",
+   "ctx": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densely recorded clinical events and rapidly evolving patient conditions in intensive care. Here we present DeepEHR, a longitudinal intensive care foundation model pretrained through self-supervised learnin",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.09222v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-08T04:30:26.171Z",
+   "tier": "B",
+   "itemTs": "2026-12-05T22:37:43.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-00ele1n",
    "pri": 45,
@@ -2347,88 +2425,6 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0e9zcju",
-   "pri": 18,
-   "kind": "note",
-   "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
-   "ctx": "Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from one human video demonstration and one prompt. The harness splits the motion into navigation and interaction phases as specified by a pretrained agent, plans the navigation, and aligns each interaction p",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.39194v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T03:30:26.154Z",
-   "tier": "B",
-   "itemTs": "2026-11-29T00:55:22.000Z",
-   "sub": "arXiv cs.AI · introduces \"Agentic Harness\"",
-   "extract": {
-    "ok": true,
-    "chars": 5128,
-    "lead": "Computer Science > Robotics arXiv:2611.39194v1 (cs) [Submitted on 29 Nov 2026] Title: ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video Authors: Junli Ren , Kaixiang Yao , Junfeng Long , Tao Huang , Huayi Wang , Yuxiao Chen , Wenhao Ding , Yan Wang , Wenjie Luo , Boris Ivanovic , Ping Luo , Masayoshi Tomizuka , Pieter Abbeel , Marco Pavone , Yuxin Chen , Ran Tian View a PDF of the paper titled ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video, by Junli Ren and 15 other authors View PDF HTML (experimental) Abstract: Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from one human video demonstration and one prompt. The harness splits the motion into navigation and interaction phases as specified by a pretrained agent, plans the navigation, and aligns each interaction phase with the target object by its affordance and perceived geometry; a frozen whole-body tracker then follows the edited reference. During exe",
-    "truncated": false,
-    "title": "[2611.39194v1] ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
-    "fetchedAt": "2026-12-01T03:30:26.154Z",
-    "full": "full/f-arxiv-cs.AI-0e9zcju.txt"
-   },
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0q0eqxa",
-   "pri": 45,
-   "kind": "note",
-   "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
-   "ctx": "As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quantization solvers such as GPTQ calibrate each weight matrix against a corrupted signal: the calibration input observed at any deep layer is the output of the cumulative quantized chain, not a clean full-precision reference. We propose CMPQ (Compensatory Quantization), which reframes the corruption as e",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.39190v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T03:30:26.154Z",
-   "tier": "B",
-   "itemTs": "2026-11-29T00:49:41.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0119qu2",
-   "pri": 45,
-   "kind": "note",
-   "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
-   "ctx": "LLM-powered agents execute tasks through interdependent LLM calls interleaved with tool executions, making end-to-end Job Completion Time (JCT) a central serving objective. Our measurements reveal that the dominant LLM inference bottleneck shifts from decoding latency at low concurrency to queueing delay at high concurrency. Speculative Decoding (SD) accelerates decoding but may degrade performance under heavy load. Dynamic arrivals and intermittent tool executions cause batch-size fluctuations ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.38629v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T03:00:26.179Z",
-   "tier": "B",
-   "itemTs": "2026-11-28T08:09:25.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2469,8 +2465,8 @@
    "slow": 96,
    "daily": 4
   },
-  "routed": 40,
-  "unrouted": 60,
+  "routed": 38,
+  "unrouted": 62,
   "unmappedLaneFamilies": []
  }
 }
