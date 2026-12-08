@@ -1,7 +1,124 @@
 {
- "generatedAt": "2026-12-08T06:30:40.800Z",
+ "generatedAt": "2026-12-08T07:00:31.398Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-03p116n",
+   "pri": 45,
+   "kind": "note",
+   "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+   "ctx": "In multi-agent workflows, transferring internal states during cross-model communication can spare the receiving model from repeating prefill over context already processed by the sender. For hybrid models, however, existing transfer methods require recurrent states that may be unavailable at intermediate prefix boundaries. We present CrossReplay, to our knowledge the first framework for cross-model prefix caching in hybrid models that reconstructs the recurrent cache on demand at matched prefix ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.10955v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-08T07:00:26.211Z",
+   "tier": "B",
+   "itemTs": "2026-12-07T12:28:45.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0f4xrtd",
+   "pri": 45,
+   "kind": "note",
+   "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+   "ctx": "Achieving generalizable humanoid loco-manipulation across diverse workspaces remains constrained by the scarcity of high-quality robot interaction data and limited onboard observations. Existing methods, often relying on costly real-world data collection and predominantly egocentric observations, struggle to acquire data efficiently and fail to handle body-aware spatial reasoning. This paper proposes OneExo, a real-to-sim-to-real framework that enables scalable humanoid whole-body trajectory syn",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.10940v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-08T07:00:26.211Z",
+   "tier": "B",
+   "itemTs": "2026-12-07T12:22:43.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0ixc57e",
+   "pri": 45,
+   "kind": "note",
+   "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+   "ctx": "Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive. LLM-based approaches can automate this process by treating each algorithm as a candidate and evolving candidates across generations. Existing methods, however, usually evolve source code directly, requiring every design change to be implemented as executable code. Moreover, knowledge from different search branches is not systematically organized, making prior search expe",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.10949v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-08T07:00:26.211Z",
+   "tier": "B",
+   "itemTs": "2026-12-07T12:25:23.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0qrqtev",
+   "pri": 45,
+   "kind": "note",
+   "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+   "ctx": "Despite recent advances in audio-visual dense video captioning (DVC), existing benchmarks and methods remain largely restricted to short clips under five minutes. However, real-world videos often last much longer with continuous visual and auditory events, leaving long-form audio-visual DVC systematically unassessed. To bridge this gap, we introduce LongAVCap-Bench, a benchmark comprising 260 long audio-visual videos (154.7 hours total, averaging 35.7 minutes) with human-verified checklists, eva",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.10902v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-08T07:00:26.211Z",
+   "tier": "B",
+   "itemTs": "2026-12-07T12:00:36.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0ripmsr",
+   "pri": 45,
+   "kind": "note",
+   "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting",
+   "ctx": "Feed-forward Gaussian Splatting has significantly enhanced reconstruction efficiency by predicting Gaussian primitives in a single pass.However, deploying these models in unbounded, urban-scale environments exposes a critical depth-resolution dilemma: uniform spatial voxelization either causes severe sampling aliasing in distant views or incurs prohibitive memory overhead and rendering bottlenecks due to an overwhelming number of redundant primitives. To break this bottleneck, we present VoLoDSp",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.10951v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-08T07:00:26.211Z",
+   "tier": "B",
+   "itemTs": "2026-12-07T12:26:16.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-0903gix",
    "pri": 45,
@@ -2308,124 +2425,6 @@
    "detectedAt": "2026-12-01T05:30:26.246Z",
    "tier": "B",
    "itemTs": "2026-11-30T04:46:34.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-09p8fqt",
-   "pri": 45,
-   "kind": "note",
-   "title": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
-   "ctx": "Long context is what lets an LLM serve real workloads: a single request can carry an entire repository, a document collection, or a long agent trajectory. It also makes the KV Cache, rather than the model weights, the dominant serving cost, because the cache grows linearly with the context and every decode step rereads all of it. Eviction, sparse attention, and low-bit quantization shrink this cost by changing which K/V entries attention sees or what values they carry, so accuracy that holds on ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.40469v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T05:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-11-30T05:24:20.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "model-switch",
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0afv8z5",
-   "pri": 45,
-   "kind": "note",
-   "title": "TILES: Measuring What Enterprise Context Adds to Frontier Models on Enterprise Transformation Tasks",
-   "ctx": "Enterprise transformation work depends on facts that exist only inside one organization, so a strong general model can still fail at it. We introduce TILES, a 42-task benchmark of enterprise-transformation work in which every task is labeled by where its answer can come from: only the customer's systems (contamination-proof), public ERP knowledge (public), or the prompt alone (control). We measure the Enterprise Transformation Index (ETI), the accuracy gain a fixed model gets from a curated tena",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.40483v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T05:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-11-30T05:33:07.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0mrxu51",
-   "pri": 45,
-   "kind": "note",
-   "title": "Evaluating LLM Translation for Prompt-Enhanced ACT-R and Soar Models",
-   "ctx": "Translating cognitive models across heterogeneous cognitive architectures is a critical yet unresolved challenge in computational cognitive science, with significant implications for model reusability, interoperability, and cross-framework validation. This paper explores the feasibility of using a Large Language Model (LLM) to facilitate automated translation between ACT-R and Soar, two widely adopted cognitive modeling frameworks. We explore the feasibility of LLM-assisted translation and ident",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.40487v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T05:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-11-30T05:36:18.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0n0f4cl",
-   "pri": 45,
-   "kind": "note",
-   "title": "Vision Transformers Need Separated Local and Global Information Processing",
-   "ctx": "Self-supervised vision transformers have become common foundation models for several applications. However, when trained at scale, these models suffer from degraded local feature representations, in which often uninformative image-background patches store global class information. While several interventions have been proposed to detect and alleviate this problem, the underlying mechanism responsible for the formation of these global tokens remains underexplored. In this work, we investigate the",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.40443v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T05:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-11-30T04:57:04.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0teymm4",
-   "pri": 45,
-   "kind": "note",
-   "title": "Enabling Formal Verification in a Common Model of Cognition",
-   "ctx": "The development of accurate and efficient cognitive models remains a central challenge in cognitive science and artificial intelligence. This paper introduces a novel methodology that integrates formal verification techniques into cognitive model development, using the Common Model of Cognition (CMoC) as a unifying framework. By translating cognitive models into state machine representations, we enable automated analysis through formal verification tools such as nuXmv. We demonstrate this approa",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.40479v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T05:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-11-30T05:32:32.000Z",
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
