@@ -1,7 +1,32 @@
 {
- "generatedAt": "2026-12-09T01:01:11.262Z",
+ "generatedAt": "2026-12-09T01:30:31.498Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-status-0kskjp6",
+   "pri": 33,
+   "kind": "note",
+   "title": "Some users unable to make purchases in the Claude iOS app",
+   "ctx": "Dec 9 , 01:17 UTC Identified - We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.",
+   "acts": [
+    {
+     "label": "Open",
+     "href": "https://status.claude.com/incidents/9hy5kp9hjyd2",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-status",
+   "detectedAt": "2026-12-09T01:30:26.266Z",
+   "tier": "A",
+   "itemTs": "2026-12-09T01:17:10.000Z",
+   "sub": "anthropic-status",
+   "clock": "daily",
+   "questions": [
+    "model-switch"
+   ]
+  },
   {
    "id": "f-arxiv-cs.AI-00dw0id",
    "pri": 45,
@@ -2415,31 +2440,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0b9tnva",
-   "pri": 45,
-   "kind": "note",
-   "title": "HoloMotion-2 Technical Report",
-   "ctx": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language. However, mapping such under-specified commands to physically viable w",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2611.41643v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-01T07:30:26.169Z",
-   "tier": "B",
-   "itemTs": "2026-11-30T17:05:10.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2477,8 +2477,8 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 96,
-   "daily": 4
+   "daily": 5,
+   "slow": 95
   },
   "routed": 41,
   "unrouted": 59,
