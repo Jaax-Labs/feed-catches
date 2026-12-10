@@ -1,7 +1,111 @@
 {
- "generatedAt": "2026-12-10T05:30:52.884Z",
+ "generatedAt": "2026-12-10T06:00:37.197Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-0ervzgu",
+   "pri": 18,
+   "kind": "note",
+   "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+   "ctx": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspec",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.15487v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-10T06:00:26.226Z",
+   "tier": "B",
+   "itemTs": "2026-12-09T18:58:34.000Z",
+   "sub": "arXiv cs.AI · introduces \"Refinement Loop\"",
+   "extract": {
+    "ok": true,
+    "chars": 4491,
+    "lead": "Computer Science > Computer Vision and Pattern Recognition arXiv:2612.15487v1 (cs) [Submitted on 9 Dec 2026] Title: AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim Authors: Congrong Xu , Siyuan Bian , Jun Gao View a PDF of the paper titled AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim, by Congrong Xu and 2 other authors View PDF HTML (experimental) Abstract: Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object poses and light powers, by trial and error, which is slow and imprecise. Both, however, are well-studied problems in 3D vision. We present AHa-3D, a harness that brings 3D vision into the agentic lo",
+    "truncated": false,
+    "title": "[2612.15487v1] AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+    "fetchedAt": "2026-12-10T06:00:26.226Z",
+    "full": "full/f-arxiv-cs.AI-0ervzgu.txt"
+   },
+   "clock": "slow",
+   "questions": [
+    "model-switch",
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0sorgul",
+   "pri": 45,
+   "kind": "note",
+   "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+   "ctx": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not detectably decrease in Telugu or Kannada (Telugu is exploratory), and increases in Hindi under both LL",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.15419v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-10T06:00:26.226Z",
+   "tier": "B",
+   "itemTs": "2026-12-09T18:22:03.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0w7ayxb",
+   "pri": 45,
+   "kind": "note",
+   "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+   "ctx": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth regarding power draw and lat",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.15475v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-10T06:00:26.226Z",
+   "tier": "B",
+   "itemTs": "2026-12-09T18:54:52.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0wdxds7",
+   "pri": 45,
+   "kind": "note",
+   "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+   "ctx": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms. A key challenge in learning generalizable search strategies for CMOPs is that complex interactions between objectives and constraints require dynamical",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.15448v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-10T06:00:26.226Z",
+   "tier": "B",
+   "itemTs": "2026-12-09T18:42:44.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-02b20sw",
    "pri": 45,
@@ -2344,102 +2448,6 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0jouedq",
-   "pri": 45,
-   "kind": "note",
-   "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
-   "ctx": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for c",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.04935v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-04T03:00:26.269Z",
-   "tier": "B",
-   "itemTs": "2026-12-03T04:01:12.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0owxj3b",
-   "pri": 45,
-   "kind": "note",
-   "title": "Glance: Visualising Reddit with Topics Over Time",
-   "ctx": "As more and more information is collected on the internet, it gets harder to keep up with all the news, developments and discussions pouring in across a multitude of domains including technology, politics, health, sports, etc. and follow a topic of interest. It is even harder to translate that information into valuable insights. With Glance, our motive is to detect and keep track of emerging topics on Reddit, while extracting more useful and hidden information by leveraging user feedback and oth",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.04910v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-04T03:00:26.269Z",
-   "tier": "B",
-   "itemTs": "2026-12-03T03:31:16.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0535fpb",
-   "pri": 45,
-   "kind": "note",
-   "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-   "ctx": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.04338v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-03T06:30:26.279Z",
-   "tier": "B",
-   "itemTs": "2026-12-02T18:55:16.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-06j6ayg",
-   "pri": 45,
-   "kind": "note",
-   "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-   "ctx": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal. The evaluation involved nine heterogeneous datasets, three temporal partitions",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.04348v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-03T06:30:26.279Z",
-   "tier": "B",
-   "itemTs": "2026-12-02T18:59:02.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
   }
  ],
  "clicks": {
@@ -2480,8 +2488,8 @@
    "slow": 97,
    "daily": 3
   },
-  "routed": 45,
-  "unrouted": 55,
+  "routed": 44,
+  "unrouted": 56,
   "unmappedLaneFamilies": []
  }
 }
