@@ -1,7 +1,32 @@
 {
- "generatedAt": "2026-12-11T00:30:37.446Z",
+ "generatedAt": "2026-12-11T01:00:43.996Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-status-1qibme5",
+   "pri": 33,
+   "kind": "note",
+   "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+   "ctx": "Dec 11 , 00:52 UTC Monitoring - A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery. Dec 11 , 00:49 UTC Investigating - We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2, and to Claude Opus 5.5 in fast mode. We will provide an update as soon as possible.",
+   "acts": [
+    {
+     "label": "Open",
+     "href": "https://status.claude.com/incidents/ny2cxjf1b0hr",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-status",
+   "detectedAt": "2026-12-11T01:00:26.367Z",
+   "tier": "A",
+   "itemTs": "2026-12-11T00:52:35.000Z",
+   "sub": "anthropic-status",
+   "clock": "daily",
+   "questions": [
+    "model-switch"
+   ]
+  },
   {
    "id": "f-anthropic-news-1459k5i",
    "pri": 6,
@@ -2432,29 +2457,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0crr8w7",
-   "pri": 45,
-   "kind": "note",
-   "title": "GeoProblem Factory: A Visual Interaction System for Solvable and Controllable Geometric Problem Generation by Leveraging Symbolic Deduction Engine",
-   "ctx": "We propose a novel system, GeoProblem Factory, designed to effectively generate high-quality geometry problems for intelligent education. The system enables to efficiently produce batches of geometry problems for teachers and students, either to save time and manual effort or to support personalized learning. Generating geometry problems is particularly challenging, as it requires ensuring both solvability and controllability from a pedagogical perspective. To address these issues, we adopt a st",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.04943v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-04T03:00:26.269Z",
-   "tier": "B",
-   "itemTs": "2026-12-03T04:05:21.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
   }
  ],
  "clicks": {
@@ -2492,11 +2494,11 @@
  },
  "editorial": {
   "clocks": {
-   "daily": 4,
-   "slow": 96
+   "daily": 5,
+   "slow": 95
   },
-  "routed": 43,
-  "unrouted": 57,
+  "routed": 44,
+  "unrouted": 56,
   "unmappedLaneFamilies": []
  }
 }
