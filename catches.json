@@ -1,7 +1,149 @@
 {
- "generatedAt": "2026-12-15T03:30:54.684Z",
+ "generatedAt": "2026-12-15T04:00:42.248Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-05k8cmp",
+   "pri": 45,
+   "kind": "note",
+   "title": "Second Opinion or Confidence Score? A Budget-Matched Test of Multi-Vendor LLM Panels for Auditing Medical Benchmark Labels",
+   "ctx": "Objective: Panels of large language models (LLMs) from different vendors are used to choose benchmark labels for expert re-checking. We asked whether a second vendor finds more doubtful labels than simpler single-model lists when the number of items a person reviews is fixed. Methods: Pre-registered tests on 1,273 MedQA exam questions whose keys US physicians re-rated (193 disputed by at least two, counting missing-information reports) compared panels of Claude Opus 5.5 and a GPT-family model wi",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.20284v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T04:00:26.146Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T22:32:27.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "model-switch"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0bp3qcm",
+   "pri": 45,
+   "kind": "note",
+   "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+   "ctx": "An agent can write and run code over private data, saves successful scripts as skills, and call a hosted services using a secret key. A single poisoned input can turn this workflow against its owner: generated code may upload private data under an attacker's key, persist a malicious skill, or race the sandbox charged with containing it. Containment must hold even when the model is steered. We present SBX, an unprivileged Linux process sandbox for self-evolving agents. SBX combines Landlock, secc",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.20339v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T04:00:26.146Z",
+   "tier": "B",
+   "itemTs": "2026-12-13T01:18:09.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0h7jt05",
+   "pri": 45,
+   "kind": "note",
+   "title": "Hide It All, Prove It Anyway: OPAL, a Function-Hiding, Anytime-Valid Zero-Knowledge Proof of Model Ownership",
+   "ctx": "Neural-watermark verification must validate a decision while keeping credentials and detector parameters private. With data-dependent stopping, the false-positive bound must hold whenever testing stops. We present OPAL, a protocol that makes this sequential decision publicly auditable. A common affine score interface connects four watermark families to a registered anytime-valid test. One zero-knowledge proof binds private scores, predictable bets, and the stopping decision to the registered det",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.20280v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T04:00:26.146Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T22:27:16.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0iu2fnt",
+   "pri": 45,
+   "kind": "note",
+   "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards",
+   "ctx": "NP-hard problems are expensive to solve exactly at scale, so practitioners resort to heuristics, hand-written rules that execute quickly and give acceptable approximate answers. Workload scheduling is one such case. If a system receives more requests than it can serve, the rule chooses the next request, and experts rewrite the rule when the workload or goals change. Since a priority rule is a concise expression, and a simulator can score it precisely on recorded traces, those scores can serve as",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.20271v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T04:00:26.146Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T22:04:11.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0o31zye",
+   "pri": 45,
+   "kind": "note",
+   "title": "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+   "ctx": "There is ongoing debate in the literature about the extent to which large language models (LLMs) understand verbal humour. Much prior work has relied on prompting LLMs to explain jokes or generate humorous content, yielding mixed evidence of comprehension versus surface-level pattern matching. We introduce a novel methodology that sidesteps explicit explanation: we assess whether LLMs' implicit similarity judgements between anchor jokes and systematic variants align with human judgements, using ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.20317v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T04:00:26.146Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T23:57:30.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0vp7wmd",
+   "pri": 45,
+   "kind": "note",
+   "title": "ReCoIL: Recognition-Control Inertia in Looped Language Models",
+   "ctx": "Does a model act on what it recognises? In looped language models it often does not: the trace states that a premise is missing, then keeps computing toward an answer. We call this recognition-control inertia: as the trace repeats a direction it acquires a behavioural inertia, so every position on the prefix carries higher probability for continuing the commitment than for abstaining. Recognition stays local and surfaces early, while control is distributed across the accumulated prefix, so token",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.20316v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T04:00:26.146Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T23:52:34.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-02tnu74",
    "pri": 45,
@@ -2282,157 +2424,6 @@
    "detectedAt": "2026-12-08T05:00:26.192Z",
    "tier": "B",
    "itemTs": "2026-12-06T15:15:45.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0se0q65",
-   "pri": 45,
-   "kind": "note",
-   "title": "When Geometry Is Not Enough: Expressivity Limits of Fisher-Metric Gaussian Approximations",
-   "ctx": "Riemannian Laplace approximations can follow a posterior ridge while assigning incorrect probabilities to different parts of it. We ask whether this mismatch can be removed by freely choosing the geodesics' starting point and the tangent Gaussian's mean and covariance under a prescribed regularized Fisher metric. For nontrivial scalar parameterizations and a curved multivariate model, we prove positive Wasserstein gaps in the slope distribution when the observed response is zero and regularizati",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.09160v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T04:30:26.171Z",
-   "tier": "B",
-   "itemTs": "2026-12-05T20:30:51.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0ucahny",
-   "pri": 18,
-   "kind": "note",
-   "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
-   "ctx": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted (reliability). We call this Marginal-Utility Gating (MUG) and test it on two opposite medical QA benchmarks: MedQA, where retrieval does not help a strong model, and PubMedQA, where gold con",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.09200v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T04:30:26.171Z",
-   "tier": "B",
-   "itemTs": "2026-12-05T21:51:16.000Z",
-   "sub": "arXiv cs.AI · introduces \"Context Engineering\"",
-   "extract": {
-    "ok": true,
-    "chars": 4458,
-    "lead": "Computer Science > Computation and Language arXiv:2612.09200v1 (cs) [Submitted on 5 Dec 2026] Title: Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance Authors: Prashanth Kumar Murali View a PDF of the paper titled Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance, by Prashanth Kumar Murali View PDF HTML (experimental) Abstract: Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted (reliability). We call this Marginal-Utility Gating (MUG) and test it on two opposite medical QA benchmarks: MedQA, where retrieval does not help a strong model, and PubMedQA, where gold context adds 17-21 points. Gates based on the model's verbalized confidence or self-consistency fall short of the best fixed policy on at least one benchmark. Admitting context only when it changes the answer, then filtering it and re-answering, is equivalent to the best fixed policy on both (w",
-    "truncated": false,
-    "title": "[2612.09200v1] Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
-    "fetchedAt": "2026-12-08T04:30:26.171Z",
-    "full": "full/f-arxiv-cs.AI-0ucahny.txt"
-   },
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0w5v5ti",
-   "pri": 45,
-   "kind": "note",
-   "title": "An EHR foundation model for clinical decision-making in intensive care",
-   "ctx": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densely recorded clinical events and rapidly evolving patient conditions in intensive care. Here we present DeepEHR, a longitudinal intensive care foundation model pretrained through self-supervised learnin",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.09222v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T04:30:26.171Z",
-   "tier": "B",
-   "itemTs": "2026-12-05T22:37:43.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-00ele1n",
-   "pri": 45,
-   "kind": "note",
-   "title": "A Two-Trace Criterion for Gyroscopic Stabilization: Orthogonal Compression and Uniform Decay Margins",
-   "ctx": "Consider a linear mechanical system with positive definite stiffness and symmetric, possibly indefinite, damping. We prove that a real skew-symmetric velocity coupling renders the system exponentially stable if and only if the damping trace and the inverse-stiffness-weighted damping trace are both positive. The sufficiency proof compresses the system along two successive directions, preserving both positive traces, and lifts a stabilizer of the compressed system by a single rank-two coupling. Th",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.08600v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T03:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-12-05T05:54:14.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0fcw17x",
-   "pri": 45,
-   "kind": "note",
-   "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
-   "ctx": "Existing LLM-agent collusion detectors mainly look at what agents say, relying on an LLM judge to rate how coordinated their messages or reasoning sound. Antitrust law faces a similar problem. US courts give the most weight to exchanged assurances of common action, while EU law presumes that firms act on what they discussed. We ask whether LLM collusion detectors can distinguish coordination that changes behavior from coordination that is just a conversation. We introduce two control conditions ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.08633v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T03:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-12-05T06:54:19.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0r8v6fb",
-   "pri": 45,
-   "kind": "note",
-   "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
-   "ctx": "Agent harnesses typically keep a failed tool call and its error message in the conversation, assuming that the error acts as corrective feedback. Prior work on models of up to 1.7B parameters found that this record instead makes the failed call more likely to recur. We test this from 0.36B to 8B parameters with 15 locally served open-weight models from five families, a 96-task agent benchmark with injected failures for which resending a call is either incorrect (invalid arguments, missing record",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.08648v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T03:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-12-05T07:27:30.000Z",
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": [
