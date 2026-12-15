@@ -1,7 +1,128 @@
 {
- "generatedAt": "2026-12-15T08:31:20.213Z",
+ "generatedAt": "2026-12-15T09:00:48.917Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-01blw58",
+   "pri": 45,
+   "kind": "note",
+   "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+   "ctx": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.22933v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T09:00:26.225Z",
+   "tier": "B",
+   "itemTs": "2026-12-14T18:57:06.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-050aw0t",
+   "pri": 45,
+   "kind": "note",
+   "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+   "ctx": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 criteria for component placement and routing across the 14 tasks. We tested six models, running each task eight times per model. Of the 672 layouts, 652 (97%) were fully connected and passed KiCad's automa",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.22897v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T09:00:26.225Z",
+   "tier": "B",
+   "itemTs": "2026-12-14T18:46:28.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-09yoyzw",
+   "pri": 45,
+   "kind": "note",
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "ctx": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that a",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.22951v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T09:00:26.225Z",
+   "tier": "B",
+   "itemTs": "2026-12-14T18:59:05.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0oxbmbq",
+   "pri": 45,
+   "kind": "note",
+   "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+   "ctx": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.22935v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T09:00:26.225Z",
+   "tier": "B",
+   "itemTs": "2026-12-14T18:57:31.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0tj95gx",
+   "pri": 45,
+   "kind": "note",
+   "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+   "ctx": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly eve",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.22952v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T09:00:26.225Z",
+   "tier": "B",
+   "itemTs": "2026-12-14T18:59:13.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-041vy73",
    "pri": 45,
@@ -162,29 +283,6 @@
    "detectedAt": "2026-12-15T08:00:26.866Z",
    "tier": "B",
    "itemTs": "2026-12-14T17:50:21.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0vftn58",
-   "pri": 45,
-   "kind": "note",
-   "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
-   "ctx": "Variable neighborhood search has popularized multi-neighborhood approaches for optimization. Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with other search controls). Adaptive Memory Programming (AMP) introduced additional facilities to leverage past search information in decision-making. Rather than considering SO, AMP, and VNS as separate and/or sequential approaches, we show how they are related.",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.22803v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-15T08:00:26.866Z",
-   "tier": "B",
-   "itemTs": "2026-12-14T17:56:36.000Z",
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
@@ -2319,109 +2417,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0cc0baa",
-   "pri": 45,
-   "kind": "note",
-   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
-   "ctx": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the a",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.11533v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T08:00:26.253Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T17:23:36.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0j76krn",
-   "pri": 18,
-   "kind": "note",
-   "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-   "ctx": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compu",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.11484v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T08:00:26.253Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T16:59:01.000Z",
-   "sub": "arXiv cs.AI · introduces \"Model Intelligence Under Compute\"",
-   "extract": {
-    "ok": true,
-    "chars": 9154,
-    "lead": "Computer Science > Artificial Intelligence arXiv:2612.11484v1 (cs) [Submitted on 7 Dec 2026] Title: MiniMax-M4: Scaling Model Intelligence Under Compute Constraints Authors: MiniMax : Alan Shen , An Chen , Aonian Li , Baichuan Zhou , Bangwei Gong , Ben Yu , Binyan Xu , Binyang Jiang , Bohan Zhang , Boji Shan , Canyu Cai , Changhao Li , Changqing Yu , Chao Han , Chenchu Zhou , Cheng Wang , Cheng Zhong , Cheng Zhu , Chenghao An , Chengjun Xiao , Chengyi Yang , Chenhao Zhang , Chenxi Wang , Chenyang Zhang , Chenyu Fang , Chi Zhang , Chi Zhou , Chuan Lin , Chunfu Zhou , Chunhao Zhang , Chunhui Du , Chunyu Zhao , Congchao Guo , Da Chen , Deming Ding , Dianjun Sun , Didi Zhu , Dingyan Zhang , Dong Chen , Dongxu Yang , Dongyu Zhang , Fanchen Meng , Fangqi Zhou , Feilong Tang , Fei Yu , Feng Ge , Gaofeng Liu , Gengcan Chen , Gengxin Li , Guancheng Li , Guangzhe Zhang , Guanle Wang , Guodong Zheng , Hai Cheng , Haichao Zhu , Haimo Zhang , Haitao Chen , Han Ding , Han Ke , Han Wu , Hanbo Song , Hang Shu , Hanglong Lv , Hao Jiang , Hao Zhang , Haohai Sun , Haojie Tang , Haonan Lu , Haotian Zhang , Haoyu Sun , Haoyu Tang , Haoyu Wang , Haoze Wu , Hezijian Xiao , Hongji Wu , Houle Yang , Huiyan",
-    "truncated": false,
-    "title": "[2612.11484v1] MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-    "fetchedAt": "2026-12-08T08:00:26.253Z",
-    "full": "full/f-arxiv-cs.AI-0j76krn.txt"
-   },
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0l5vej0",
-   "pri": 45,
-   "kind": "note",
-   "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
-   "ctx": "Retrieval-augmented generation can leverage historical support cases for emotional-support response generation. Yet semantic similarity between complete cases is only an indirect retrieval objective: event and topic overlap may dominate without explicitly ensuring that the retrieved case addresses the same cognitive problem. We propose Co-RAG for cases with identifiable cognitive distortions. Rather than adding labels to complete cases, Co-RAG redefines each retrievable entry as a fine-grained c",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.11526v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T08:00:26.253Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T17:19:46.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-03p116n",
-   "pri": 45,
-   "kind": "note",
-   "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
-   "ctx": "In multi-agent workflows, transferring internal states during cross-model communication can spare the receiving model from repeating prefill over context already processed by the sender. For hybrid models, however, existing transfer methods require recurrent states that may be unavailable at intermediate prefix boundaries. We present CrossReplay, to our knowledge the first framework for cross-model prefix caching in hybrid models that reconstructs the recurrent cache on demand at matched prefix ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.10955v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T07:00:26.211Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T12:28:45.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2465,8 +2460,8 @@
    "slow": 97,
    "daily": 3
   },
-  "routed": 36,
-  "unrouted": 64,
+  "routed": 38,
+  "unrouted": 62,
   "unmappedLaneFamilies": []
  }
 }
