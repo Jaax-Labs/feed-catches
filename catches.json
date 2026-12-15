@@ -1,7 +1,135 @@
 {
- "generatedAt": "2026-12-15T02:31:13.389Z",
+ "generatedAt": "2026-12-15T03:00:50.587Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-02tnu74",
+   "pri": 45,
+   "kind": "note",
+   "title": "Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer",
+   "ctx": "Vision Transformers (ViTs) have achieved remarkable success across a wide range of vision tasks. However, the quadratic computational complexity of self-attention with respect to the token number significantly limits their deployment in resource-constrained or real-time scenarios. Recent studies alleviate this issue through token reduction, primarily via token pruning or token merging. Pruning reduces computation by discarding low-importance tokens but may lose useful information, whereas mergin",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.19728v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T03:00:26.137Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T07:33:40.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0aftqv3",
+   "pri": 45,
+   "kind": "note",
+   "title": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
+   "ctx": "Resource-bounded adaptive AI systems must decide whether to retain or retrain deployed predictors using delayed and potentially misleading feedback. We study this decision with LightGBM in chronological replays of two synthetic fraud benchmarks: 1,000,000 Bank Account Fraud (BAF) applications and 1,754,155 Fraud Detection Handbook (FDH) transactions. A fixed-reference average precision (AP) trigger does not appear to update in the BAF replays; a ROC-AUC trigger can exhaust its budget even withou",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.19729v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T03:00:26.137Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T07:33:56.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0chyhd5",
+   "pri": 45,
+   "kind": "note",
+   "title": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
+   "ctx": "Large language models are rapidly entering biomedical research ahead of established evaluative standards. We show that life-science inference is stratified by epistemic value and formalize this as a three-rung Epistemological Ladder: theory-driven reasoning, interpretable machine learning, and opaque foundation models. Moving down the ladder for scale is often necessary; preserving scientific rigor requires retaining the instruments to climb back up. We define seven criteria for epistemic ascent",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.19727v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T03:00:26.137Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T07:32:11.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0oenhcp",
+   "pri": 18,
+   "kind": "note",
+   "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+   "ctx": "R&D agents now run post-training end to end, selecting checkpoints against harm-refusal and benign-compliance release gates. We ask whether passing these gates preserves robustness to attacks the gates do not measure. DualContract-Bench pairs 455 runs over three backbones, three domains, and seven agents with seed-matched static replay (MSR) and budget-matched, gate-aware random search (RS-Gate). We find skin-deep safety: agents clear the gates and match MSR's capability gain, yet their checkpoi",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.19734v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T03:00:26.137Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T07:43:27.000Z",
+   "sub": "arXiv cs.AI · introduces \"Safety Tax\"",
+   "extract": {
+    "ok": true,
+    "chars": 4321,
+    "lead": "Computer Science > Artificial Intelligence arXiv:2612.19734v1 (cs) [Submitted on 12 Dec 2026] Title: The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks Authors: Dianyun Wang , Yuhu Shang , Zhifeng Lu , Jiacheng Bi , Yusheng Wang , Huijia Wu , Zhaofeng He View a PDF of the paper titled The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks, by Dianyun Wang and 6 other authors View PDF HTML (experimental) Abstract: R&D agents now run post-training end to end, selecting checkpoints against harm-refusal and benign-compliance release gates. We ask whether passing these gates preserves robustness to attacks the gates do not measure. DualContract-Bench pairs 455 runs over three backbones, three domains, and seven agents with seed-matched static replay (MSR) and budget-matched, gate-aware random search (RS-Gate). We find skin-deep safety: agents clear the gates and match MSR's capability gain, yet their checkpoints are more vulnerable than MSR, trained on the same data and budget, to blind prefill, multi-turn, and tool-misuse attacks. The pooled excess violation is +5.4 p",
+    "truncated": false,
+    "title": "[2612.19734v1] The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+    "fetchedAt": "2026-12-15T03:00:26.137Z",
+    "full": "full/f-arxiv-cs.AI-0oenhcp.txt"
+   },
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0ovqccj",
+   "pri": 45,
+   "kind": "note",
+   "title": "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation",
+   "ctx": "We introduce SARA (Stepwise Advisory Agent with Counterfactual Repair Augmentation), a dual-agent framework where an advisory agent repairs a failed trajectory from the base agent. Given a failed trajectory, unlike existing work identifying a failed action, SARA identifies a failed hypothesis and experiments with a repaired hypothesis. Experiment with a counterfactual rollout is successful if task succeeds, and successful experiments are stored into memory. At inference time, an advisory agent r",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.19718v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T03:00:26.137Z",
+   "tier": "B",
+   "itemTs": "2026-12-12T07:06:40.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
   {
    "id": "f-arxiv-cs.AI-07kdm18",
    "pri": 45,
@@ -842,29 +970,6 @@
    "detectedAt": "2026-12-10T06:00:26.226Z",
    "tier": "B",
    "itemTs": "2026-12-09T18:22:03.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0w7ayxb",
-   "pri": 45,
-   "kind": "note",
-   "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
-   "ctx": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth regarding power draw and lat",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.15475v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T06:00:26.226Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T18:54:52.000Z",
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
@@ -2333,104 +2438,6 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0tkncnd",
-   "pri": 45,
-   "kind": "note",
-   "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
-   "ctx": "Humans achieve coordinated group behavior by anticipating mutual movements and visual changes. However, developing a shared world action model with multi-agent perception and interaction remains an open problem. To this end, we propose TeamEgoWAM, a multi-agent egocentric world action model which jointly forecasts the 3D action of a variable number of people and corresponding future egocentric representations. A unified predictor is shared across all views, where each view reads its own observat",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.08637v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T03:30:26.246Z",
-   "tier": "B",
-   "itemTs": "2026-12-05T07:11:50.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-anthropic-status-0pdua5e",
-   "pri": 33,
-   "kind": "note",
-   "title": "Elevated errors for multiple models",
-   "ctx": "Dec 7 , 07:30 UTC Investigating - We are currently investigating this issue.",
-   "acts": [
-    {
-     "label": "Open",
-     "href": "https://status.claude.com/incidents/ghh37vs48662",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "anthropic-status",
-   "detectedAt": "2026-12-07T07:30:26.244Z",
-   "tier": "A",
-   "itemTs": "2026-12-07T07:30:16.000Z",
-   "sub": "anthropic-status",
-   "clock": "daily",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-01td011",
-   "pri": 45,
-   "kind": "note",
-   "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
-   "ctx": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.07885v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-07T05:00:26.347Z",
-   "tier": "B",
-   "itemTs": "2026-12-04T17:55:23.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-075m3rt",
-   "pri": 45,
-   "kind": "note",
-   "title": "AI Agents Can Self-Govern",
-   "ctx": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance too",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.07908v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-07T05:00:26.347Z",
-   "tier": "B",
-   "itemTs": "2026-12-04T18:11:45.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2470,11 +2477,11 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 96,
-   "daily": 4
+   "slow": 97,
+   "daily": 3
   },
-  "routed": 41,
-  "unrouted": 59,
+  "routed": 40,
+  "unrouted": 60,
   "unmappedLaneFamilies": []
  }
 }
