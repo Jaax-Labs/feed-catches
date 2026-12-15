@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-15T21:30:32.421Z",
+ "generatedAt": "2026-12-15T22:00:51.481Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-news-0w3orqb",
+   "pri": 6,
+   "kind": "note",
+   "title": "Anthropic — Policy principles embedded evaluators",
+   "ctx": "Anthropic is the largest single hop-0 surface in the cascade study (6 of 40). A new slug on this page is day-zero.",
+   "acts": [
+    {
+     "label": "Open announcement",
+     "href": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-news",
+   "detectedAt": "2026-12-15T22:00:26.181Z",
+   "tier": "A",
+   "itemTs": null,
+   "sub": "anthropic.com/news · hop 0",
+   "extract": {
+    "ok": true,
+    "chars": 18120,
+    "lead": "01 Embedded evaluation should focus on a defined set of catastrophic risks from frontier models As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027. The most capable AI models could pose serious risks to global security and safety if they are not trained, secured, and deployed with adequate risk mitigations. Right now, only a handful of companies, including Anthropic, are building these models, and governments have limited visibility into how well those companies are managing those risks. Giving ongoing, embedded access to outside evaluators, also known as independent verification organizations (IVOs), can help g",
+    "truncated": false,
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies \\ Anthropic",
+    "fetchedAt": "2026-12-15T22:00:26.181Z",
+    "full": "full/f-anthropic-news-0w3orqb.txt"
+   },
+   "clock": "daily",
+   "questions": []
+  },
   {
    "id": "f-anthropic-news-0nav79l",
    "pri": 6,
@@ -2400,32 +2432,6 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0g67iwk",
-   "pri": 45,
-   "kind": "note",
-   "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-   "ctx": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.11687v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T09:00:26.343Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T18:53:35.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft",
-    "graph-memory"
-   ]
   }
  ],
  "clicks": {
@@ -2466,11 +2472,11 @@
  },
  "editorial": {
   "clocks": {
-   "daily": 4,
-   "slow": 96
+   "daily": 5,
+   "slow": 95
   },
-  "routed": 38,
-  "unrouted": 62,
+  "routed": 37,
+  "unrouted": 63,
   "unmappedLaneFamilies": []
  }
 }
