@@ -1,7 +1,78 @@
 {
- "generatedAt": "2026-12-15T05:00:44.233Z",
+ "generatedAt": "2026-12-15T05:31:10.450Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-0ii9ej0",
+   "pri": 45,
+   "kind": "note",
+   "title": "From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs",
+   "ctx": "Recent advances in large language models (LLMs) capable of structured, deliberative reasoning mark a pivotal step toward human-level intelligence. Yet, fine-tuning LLMs to cultivate reasoning induces significant distributional shifts, causing catastrophic forgetting of previously acquired capabilities, particularly on non-reasoning tasks such as instruction following and safety alignment. Although catastrophic forgetting has been widely studied in continual learning (CL), existing CL methods tra",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.21572v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T05:30:26.317Z",
+   "tier": "B",
+   "itemTs": "2026-12-14T06:27:50.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0u69b62",
+   "pri": 45,
+   "kind": "note",
+   "title": "How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs",
+   "ctx": "Agent platforms hold tool calls for human approval, and LLM guardrails could cut this load by letting low-risk calls run unreviewed. We measure how many approvals such guardrails save on 1,540 approval requests that humans decided on a production agent platform. We show these requests to commercial and open LLMs of several families and sizes, prompted to judge the risk of each request. We assume that requests a guardrail lets through would run without approval, and count a false negative when th",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.21585v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T05:30:26.317Z",
+   "tier": "B",
+   "itemTs": "2026-12-14T06:36:06.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-0un1kiw",
+   "pri": 45,
+   "kind": "note",
+   "title": "Semantic Representations Across Imagery Conditions in EEG Decoding",
+   "ctx": "Semantic decoding from electroencephalogram often assumes a fixed internal expression for each target, although the same communicative intent arises under different imagery conditions. We propose a multi-imagery paradigm in which identical semantic targets are expressed through word, sentence, and visual imagery alongside a rest state in 20 healthy participants. Signal analysis shows spectral and spatial variability specific to each participant and a weak positive correspondence of semantic targ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.21583v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-15T05:30:26.317Z",
+   "tier": "B",
+   "itemTs": "2026-12-14T06:34:31.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-05k8cmp",
    "pri": 45,
@@ -2308,31 +2379,6 @@
    "questions": []
   },
   {
-   "id": "f-arxiv-cs.AI-0w186nm",
-   "pri": 45,
-   "kind": "note",
-   "title": "Nanolize Code with Agents",
-   "ctx": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.10354v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T06:00:26.220Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T05:09:03.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
    "id": "f-arxiv-cs.AI-0cidh5k",
    "pri": 45,
    "kind": "note",
@@ -2379,56 +2425,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0kn0wzv",
-   "pri": 45,
-   "kind": "note",
-   "title": "OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents",
-   "ctx": "AI-infrastructure agents that tune GPU kernels or quantize models rely on automated verdicts to promote and deliver candidates, yet hardware noise, adaptive search, and runtime tampering routinely corrupt them. We decompose measured-minus-target score error into three intervention points along the measurement pipeline---noise and selection (N), adaptive reuse (A), and in-process tampering (T)---and present OAK-Forge, a dependency-free, contract-frozen harness decoupling observation from judgment",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.09760v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T05:00:26.192Z",
-   "tier": "B",
-   "itemTs": "2026-12-06T14:29:18.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0nh08ak",
-   "pri": 45,
-   "kind": "note",
-   "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
-   "ctx": "Fact-verification systems use adaptive workflows to decompose claims and acquire evidence through retrieval, tools, and multi-agent reasoning. These workflows can improve verification but may alter the claim by dropping qualifiers such as time, quantity, attribution, or comparison scope. We call this failure verification-target drift. Existing methods improve decomposition or retrieval independently but do not explicitly prevent downstream execution from changing an accepted verification target.",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.09804v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T05:00:26.192Z",
-   "tier": "B",
-   "itemTs": "2026-12-06T15:15:45.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2471,8 +2467,8 @@
    "slow": 97,
    "daily": 3
   },
-  "routed": 40,
-  "unrouted": 60,
+  "routed": 38,
+  "unrouted": 62,
   "unmappedLaneFamilies": []
  }
 }
