@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-15T17:00:51.362Z",
+ "generatedAt": "2026-12-15T17:31:12.548Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-news-0nav79l",
+   "pri": 6,
+   "kind": "note",
+   "title": "Anthropic — Disrupting deceptive recruitment russia",
+   "ctx": "Anthropic is the largest single hop-0 surface in the cascade study (6 of 40). A new slug on this page is day-zero.",
+   "acts": [
+    {
+     "label": "Open announcement",
+     "href": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-news",
+   "detectedAt": "2026-12-15T17:30:26.340Z",
+   "tier": "A",
+   "itemTs": null,
+   "sub": "anthropic.com/news · hop 0",
+   "extract": {
+    "ok": true,
+    "chars": 46898,
+    "lead": "01 Overview of the operation In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible . The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted . Overview of the operation In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals ",
+    "truncated": false,
+    "title": "Disrupting a deceptive recruitment operation \\ Anthropic",
+    "fetchedAt": "2026-12-15T17:30:26.340Z",
+    "full": "full/f-anthropic-news-0nav79l.txt"
+   },
+   "clock": "daily",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-01blw58",
    "pri": 45,
@@ -2394,29 +2426,6 @@
     "agent-craft",
     "graph-memory"
    ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0o7r0qv",
-   "pri": 45,
-   "kind": "note",
-   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-   "ctx": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.11691v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T09:00:26.343Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T18:54:29.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
   }
  ],
  "clicks": {
@@ -2457,8 +2466,8 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 97,
-   "daily": 3
+   "daily": 4,
+   "slow": 96
   },
   "routed": 38,
   "unrouted": 62,
