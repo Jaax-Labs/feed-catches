@@ -1,7 +1,156 @@
 {
- "generatedAt": "2026-12-16T04:00:49.394Z",
+ "generatedAt": "2026-12-16T04:30:34.119Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-032ez4a",
+   "pri": 45,
+   "kind": "note",
+   "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+   "ctx": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are executed. In root cause analysis (RCA) of microservice failures, this raises a key design question: should the model analyse raw telemetry itself through code execution, or should the harness perform ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.24182v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-16T04:30:26.287Z",
+   "tier": "B",
+   "itemTs": "2026-12-15T10:34:52.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-09n4ssu",
+   "pri": 45,
+   "kind": "note",
+   "title": "Learning Notions of Responsibility: From PAC Learnability to Neural Networks and LLMs",
+   "ctx": "Responsibility is one of the more pivotal notions that AI systems must understand to be able to assess the ethical implications of their own and others' behaviors. Yet, in spite of its importance, the computational and learning-theoretic properties of responsibility attribution remain less understood. We study three formal notions of responsibility in Boolean games and ask whether these notions can be learned from labeled examples. We define an embedding of Boolean game instances into fixed-dime",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.24168v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-16T04:30:26.287Z",
+   "tier": "B",
+   "itemTs": "2026-12-15T10:25:00.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0d0vgs9",
+   "pri": 45,
+   "kind": "note",
+   "title": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
+   "ctx": "Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual guidance for remote sensing categories that vary substantially across regions and are often distinguished by their morphology and surrounding context. We observe that a category unseen during training is not necessarily entirely novel in the",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.24190v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-16T04:30:26.287Z",
+   "tier": "B",
+   "itemTs": "2026-12-15T10:38:49.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0j3y1hg",
+   "pri": 45,
+   "kind": "note",
+   "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+   "ctx": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. Evaluating such decompositions requires a benchmark on which the two sources can be measured separately. Existing ambiguous-question datasets do not allow this: at best, they provide ground truth for ambiguity, and they lack an independent measure of knowledge difficulty for each clarification, so a ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.24203v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-16T04:30:26.287Z",
+   "tier": "B",
+   "itemTs": "2026-12-15T10:45:13.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0ouipdd",
+   "pri": 45,
+   "kind": "note",
+   "title": "AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation",
+   "ctx": "During aircraft turnaround, airport partners need to know which operations can proceed, which resources they require, and what evidence confirms that their prerequisites have been met. We present the Airport Information Semantic Scheme (AISS), an OWL ontology that represents ground operations, their dependencies and resource requirements, and the sources that report events. Five competency queries returned the expected answers for a synthetic turnaround scenario. A separate comparison across ten",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.24231v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-16T04:30:26.287Z",
+   "tier": "B",
+   "itemTs": "2026-12-15T11:03:55.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0svo92u",
+   "pri": 18,
+   "kind": "note",
+   "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
+   "ctx": "Text rendering in text-to-image diffusion models has advanced substantially. However, existing open-source models struggle with under-represented scripts such as Arabic, even when their text encoders support Arabic, highlighting a gap between language understanding and visual rendering. We introduce HARF, a two-stage training framework that enables pretrained diffusion models to natively render realistic Arabic text using only synthetic data. In the first stage, we teach the model Arabic letter-",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.24234v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-16T04:30:26.287Z",
+   "tier": "B",
+   "itemTs": "2026-12-15T11:04:38.000Z",
+   "sub": "arXiv cs.AI · introduces \"Rendering Gap\"",
+   "extract": {
+    "ok": true,
+    "chars": 4968,
+    "lead": "Computer Science > Computer Vision and Pattern Recognition arXiv:2612.24234v1 (cs) [Submitted on 15 Dec 2026] Title: Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models Authors: Youssef Mohamed , Mohamed Elhoseiny , Abdelrahman Eldesokey View a PDF of the paper titled Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models, by Youssef Mohamed and 2 other authors View PDF HTML (experimental) Abstract: Text rendering in text-to-image diffusion models has advanced substantially. However, existing open-source models struggle with under-represented scripts such as Arabic, even when their text encoders support Arabic, highlighting a gap between language understanding and visual rendering. We introduce HARF, a two-stage training framework that enables pretrained diffusion models to natively render realistic Arabic text using only synthetic data. In the first stage, we teach the model Arabic letter-forms through glyph-conditioned fine-tuning. To preserve stylistic diversity and existing English capabilities, we draw inspiration from cross-lingual transfer in text and mix the Arabic training data with styled English text images gener",
+    "truncated": false,
+    "title": "[2612.24234v1] Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
+    "fetchedAt": "2026-12-16T04:30:26.287Z",
+    "full": "full/f-arxiv-cs.AI-0svo92u.txt"
+   },
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-0i2n196",
    "pri": 45,
@@ -2288,150 +2437,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0dbfjem",
-   "pri": 45,
-   "kind": "note",
-   "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
-   "ctx": "Large language models (LLMs) have made substantial progress in general code generation, yet their code-generation capabilities in scientific domains, particularly on real-world geospatial tasks, remain insufficiently evaluated. To address this gap, we introduce GeoCodeBench, a real-world benchmark for geospatial code generation. It comprises 178 end-to-end tasks reconstructed from real open-source projects and covers four core categories of geospatial applications. Each task provides a natural-l",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.12374v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-09T03:30:26.242Z",
-   "tier": "B",
-   "itemTs": "2026-12-08T03:10:07.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0m2ezfp",
-   "pri": 45,
-   "kind": "note",
-   "title": "One Agent, Many Teams: Learning Pokémon VGC Doubles from Human Replays",
-   "ctx": "Competitive Pokémon VGC (doubles) is a two-player, partially observable, simultaneous-move stochastic game in which each player also coordinates two units: each side brings four of six Pokémon, fields two, and picks a joint action for both every turn without seeing the opponent's. An irreversible bring-4/lead-2 preview precedes turn one, so good play depends on the matchup. Prior work established a specialist-generalist trade-off as the training team set grows. We train one policy for many teams",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.12357v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-09T03:30:26.242Z",
-   "tier": "B",
-   "itemTs": "2026-12-08T02:45:26.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0mwfunm",
-   "pri": 45,
-   "kind": "note",
-   "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
-   "ctx": "We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first knowledge-graph construction and question auditing. Supervised fine-tuning (SFT) aligns tool-use trajectories, while reinforcement learning improves task resolution and efficiency. Controlled 9B SFT comparisons show that our data yields higher average success than both orig",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.12367v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-09T03:30:26.242Z",
-   "tier": "B",
-   "itemTs": "2026-12-08T02:57:45.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-anthropic-status-0kskjp6",
-   "pri": 33,
-   "kind": "note",
-   "title": "Some users unable to make purchases in the Claude iOS app",
-   "ctx": "Dec 9 , 01:17 UTC Identified - We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.",
-   "acts": [
-    {
-     "label": "Open",
-     "href": "https://status.claude.com/incidents/9hy5kp9hjyd2",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "anthropic-status",
-   "detectedAt": "2026-12-09T01:30:26.266Z",
-   "tier": "A",
-   "itemTs": "2026-12-09T01:17:10.000Z",
-   "sub": "anthropic-status",
-   "clock": "daily",
-   "questions": [
-    "model-switch"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-00dw0id",
-   "pri": 45,
-   "kind": "note",
-   "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
-   "ctx": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy'",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.11688v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T09:00:26.343Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T18:54:03.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0dkbwrn",
-   "pri": 45,
-   "kind": "note",
-   "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-   "ctx": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation.",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.11710v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-08T09:00:26.343Z",
-   "tier": "B",
-   "itemTs": "2026-12-07T18:59:22.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
   }
  ],
  "clicks": {
@@ -2472,11 +2477,11 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 95,
-   "daily": 5
+   "slow": 96,
+   "daily": 4
   },
-  "routed": 37,
-  "unrouted": 63,
+  "routed": 35,
+  "unrouted": 65,
   "unmappedLaneFamilies": []
  }
 }
