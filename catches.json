@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-16T15:30:41.169Z",
+ "generatedAt": "2026-12-16T16:00:53.177Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-news-03n2974",
+   "pri": 6,
+   "kind": "note",
+   "title": "Anthropic — Model hardware standard arm",
+   "ctx": "Anthropic is the largest single hop-0 surface in the cascade study (6 of 40). A new slug on this page is day-zero.",
+   "acts": [
+    {
+     "label": "Open announcement",
+     "href": "https://www.anthropic.com/news/model-hardware-standard-arm",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-news",
+   "detectedAt": "2026-12-16T16:00:26.259Z",
+   "tier": "A",
+   "itemTs": null,
+   "sub": "anthropic.com/news · hop 0",
+   "extract": {
+    "ok": true,
+    "chars": 2855,
+    "lead": "01 Making physical devices accessible to AI agents For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS. Making physical devices accessible to AI agents MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment. Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm’s work also extends to devices with limited memory and power. For example, MHS can run on the chip i",
+    "truncated": false,
+    "title": "Advancing the Model Hardware Standard with Arm \\ Anthropic",
+    "fetchedAt": "2026-12-16T16:00:26.259Z",
+    "full": "full/f-anthropic-news-03n2974.txt"
+   },
+   "clock": "daily",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-05fe6ll",
    "pri": 45,
@@ -2402,38 +2434,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0kwj65j",
-   "pri": 18,
-   "kind": "note",
-   "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
-   "ctx": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this wo",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.13543v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-09T05:00:26.240Z",
-   "tier": "B",
-   "itemTs": "2026-12-08T17:20:20.000Z",
-   "sub": "arXiv cs.AI · introduces \"Nonspeech Gap\"",
-   "extract": {
-    "ok": true,
-    "chars": 4690,
-    "lead": "Computer Science > Sound arXiv:2612.13543v1 (cs) [Submitted on 8 Dec 2026] Title: Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models Authors: Ziqi Wang , Boyan Han , Yiwei Wang , Junsong Yuan , Yujun Cai View a PDF of the paper titled Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models, by Ziqi Wang and 4 other authors View PDF HTML (experimental) Abstract: This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this work, we investigate the speech-nonspeech utilization gap by tracing audio information from encoding to final predictions through representation probing and causal information-flow analysis in LALMs. We find that nonspeech information re",
-    "truncated": false,
-    "title": "[2612.13543v1] Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
-    "fetchedAt": "2026-12-09T05:00:26.240Z",
-    "full": "full/f-arxiv-cs.AI-0kwj65j.txt"
-   },
-   "clock": "slow",
-   "questions": []
   }
  ],
  "clicks": {
@@ -2474,8 +2474,8 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 96,
-   "daily": 4
+   "daily": 5,
+   "slow": 95
   },
   "routed": 34,
   "unrouted": 66,
