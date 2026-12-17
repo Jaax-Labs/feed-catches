@@ -1,7 +1,133 @@
 {
- "generatedAt": "2026-12-17T05:00:29.202Z",
+ "generatedAt": "2026-12-17T05:30:36.687Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-006cnzy",
+   "pri": 45,
+   "kind": "note",
+   "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+   "ctx": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to optimize, and the contributions of its design features have not been systematically investigated. We build Fast Temporal-IDIR (ftIDIR), a time-conditioned INR, up from a minimal base by greedy forward selection with objec",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.27099v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-17T05:30:26.181Z",
+   "tier": "B",
+   "itemTs": "2026-12-16T18:10:43.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-04m6j0n",
+   "pri": 45,
+   "kind": "note",
+   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+   "ctx": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.27214v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-17T05:30:26.181Z",
+   "tier": "B",
+   "itemTs": "2026-12-16T18:58:06.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": [
+    "agent-craft"
+   ]
+  },
+  {
+   "id": "f-arxiv-cs.AI-079lnrq",
+   "pri": 18,
+   "kind": "note",
+   "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+   "ctx": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noi",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.27231v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-17T05:30:26.181Z",
+   "tier": "B",
+   "itemTs": "2026-12-16T18:59:56.000Z",
+   "sub": "arXiv cs.AI · introduces \"Diffusability Frontier\"",
+   "extract": {
+    "ok": true,
+    "chars": 4481,
+    "lead": "Computer Science > Computer Vision and Pattern Recognition arXiv:2612.27231v1 (cs) [Submitted on 16 Dec 2026] Title: Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis Authors: Shilong Zhang , Shoufa Chen , Yatai Ji , Hui Ding , Wei Peng , Fanny Yang , Lu Guo , Mindi Yuan , Wei Liu , Ping Luo View a PDF of the paper titled Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis, by Shilong Zhang and 9 other authors View PDF HTML (experimental) Abstract: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias",
+    "truncated": false,
+    "title": "[2612.27231v1] Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "fetchedAt": "2026-12-17T05:30:26.181Z",
+    "full": "full/f-arxiv-cs.AI-079lnrq.txt"
+   },
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0j86c76",
+   "pri": 45,
+   "kind": "note",
+   "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+   "ctx": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU mem",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.27226v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-17T05:30:26.181Z",
+   "tier": "B",
+   "itemTs": "2026-12-16T18:59:31.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0q5l42p",
+   "pri": 45,
+   "kind": "note",
+   "title": "Sampling a Language Model by Perturbing Its Weights",
+   "ctx": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using w",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.27227v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-17T05:30:26.181Z",
+   "tier": "B",
+   "itemTs": "2026-12-16T18:59:34.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-017es18",
    "pri": 45,
@@ -2313,125 +2439,6 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-08iz5bo",
-   "pri": 45,
-   "kind": "note",
-   "title": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
-   "ctx": "Model-based diagnosis identifies the underlying causes of abnormal system behavior and requires operational observations and an expressive system representation. However, these representations are typically constructed by domain experts, making their construction and maintenance resource-intensive. Meanwhile, cyber-physical systems continuously generate time-series data that remain largely underutilized for diagnosis model learning. Automatically deriving diagnosis models from these data therefo",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.14756v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T04:00:26.264Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T10:45:28.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0br6ea2",
-   "pri": 45,
-   "kind": "note",
-   "title": "Rethinking Capacity in Lightweight 3D Medical Image Segmentation",
-   "ctx": "Lightweight 3D medical image segmentation has largely advanced through architectural compression. We explore a complementary dimension of capacity: where reusable structural knowledge is maintained and how it is utilized. We propose MemoryPSI, a Memory-guided Prior-State Integration framework that rethinks capacity through parameter--knowledge decoupling. A compact network extracts patient-specific evidence, while a fixed-size persistent structural state accumulates reusable representations thro",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.14732v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T04:00:26.264Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T10:23:37.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0j5dfif",
-   "pri": 45,
-   "kind": "note",
-   "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction",
-   "ctx": "Governing large AI swarms requires rewarding useful computation without verifying every answer. Multi-task peer prediction offers a route by paying agents from relationships among answers across tasks. To our knowledge, we provide the first empirical study of controllers choosing provider-supplied LLM reasoning settings under these payments. We model a game where utility is reward times peer score minus token cost and evaluate six models. A five-run online comparison finds no clear accuracy adva",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.14735v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T04:00:26.264Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T10:28:20.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0pxtk40",
-   "pri": 45,
-   "kind": "note",
-   "title": "The Shelf Life of LLM Findings",
-   "ctx": "Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes to track capabilities, risks, and biases, but these studies rarely follow up on such claims as new model generations are released. In this work, we present a longitudinal re-evaluation of 50 findings across 20 models from eight developers, released between July 2024 and September",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.14811v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T04:00:26.264Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T11:30:56.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "model-switch"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-05k4b0i",
-   "pri": 45,
-   "kind": "note",
-   "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
-   "ctx": "Time-series foundation models provide accurate zero-shot forecasts, but streaming inference is expensive because each arrival slides the input by one patch while conventional inference re-encodes the entire window. Append-only language-model KV caching is inapplicable because a slide also evicts the oldest patch and leaves the surviving states stale. We introduce a rolling KV cache that treats cross-window reuse as bounded staleness. Per-layer KV states reside in a ring buffer; each fast update ",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.14237v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T02:30:26.154Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T03:20:20.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
   }
  ],
  "clicks": {
@@ -2475,8 +2482,8 @@
    "slow": 95,
    "daily": 5
   },
-  "routed": 33,
-  "unrouted": 67,
+  "routed": 32,
+  "unrouted": 68,
   "unmappedLaneFamilies": []
  }
 }
