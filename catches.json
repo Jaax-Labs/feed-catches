@@ -1,7 +1,145 @@
 {
- "generatedAt": "2026-12-18T05:00:30.627Z",
+ "generatedAt": "2026-12-18T05:30:37.183Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-arxiv-cs.AI-002m1w4",
+   "pri": 45,
+   "kind": "note",
+   "title": "Joint Discrete Diffusion",
+   "ctx": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalizatio",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.29437v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-18T05:30:26.256Z",
+   "tier": "B",
+   "itemTs": "2026-12-17T18:59:35.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-03ktjta",
+   "pri": 45,
+   "kind": "note",
+   "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+   "ctx": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outp",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.29444v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-18T05:30:26.256Z",
+   "tier": "B",
+   "itemTs": "2026-12-17T18:59:57.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0845jqf",
+   "pri": 45,
+   "kind": "note",
+   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+   "ctx": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.29421v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-18T05:30:26.256Z",
+   "tier": "B",
+   "itemTs": "2026-12-17T18:57:40.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-08mn2wr",
+   "pri": 45,
+   "kind": "note",
+   "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+   "ctx": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA tasks, and the use of lexical models based on semantic distance or word overlap has declined in favo",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.29410v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-18T05:30:26.256Z",
+   "tier": "B",
+   "itemTs": "2026-12-17T18:55:38.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-09sao2n",
+   "pri": 45,
+   "kind": "note",
+   "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+   "ctx": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came from. Because AUROC is an average over pairs of steps, both shortcuts can be measured exactly. On ou",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.29403v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-18T05:30:26.256Z",
+   "tier": "B",
+   "itemTs": "2026-12-17T18:53:52.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
+  {
+   "id": "f-arxiv-cs.AI-0a4gse5",
+   "pri": 45,
+   "kind": "note",
+   "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+   "ctx": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a ",
+   "acts": [
+    {
+     "label": "Open paper",
+     "href": "https://arxiv.org/abs/2612.29399v1",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "arxiv-cs.AI",
+   "detectedAt": "2026-12-18T05:30:26.256Z",
+   "tier": "B",
+   "itemTs": "2026-12-17T18:52:22.000Z",
+   "sub": "arXiv cs.AI",
+   "clock": "slow",
+   "questions": []
+  },
   {
    "id": "f-arxiv-cs.AI-08ua93o",
    "pri": 45,
@@ -1282,29 +1420,6 @@
    "questions": []
   },
   {
-   "id": "f-arxiv-cs.AI-0tursi1",
-   "pri": 45,
-   "kind": "note",
-   "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
-   "ctx": "Can inference serve as the update rule of a training loop? We place a large language model (LLM) where an optimizer such as Adam normally sits: at every step it reads the evaluated weight vectors with their scalar losses and writes the complete next weight vector, and every valid proposal is executed, whether the loss falls or rises. The LLM sees no examples, labels, or gradients, and the adapted network runs forward passes only. Across three function-fitting targets, six initializations, and tw",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.22787v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-15T08:00:26.866Z",
-   "tier": "B",
-   "itemTs": "2026-12-14T17:50:21.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
    "id": "f-arxiv-cs.AI-0hrdvv9",
    "pri": 45,
    "kind": "note",
@@ -1687,31 +1802,6 @@
    "detectedAt": "2026-12-14T05:00:26.233Z",
    "tier": "B",
    "itemTs": "2026-12-11T18:59:07.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0tye5mz",
-   "pri": 45,
-   "kind": "note",
-   "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-   "ctx": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entit",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.19026v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-14T05:00:26.233Z",
-   "tier": "B",
-   "itemTs": "2026-12-11T18:58:44.000Z",
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": [
@@ -2325,121 +2415,6 @@
    "questions": [
     "model-switch"
    ]
-  },
-  {
-   "id": "f-anthropic-news-1459k5i",
-   "pri": 6,
-   "kind": "note",
-   "title": "Anthropic — Risk report updates",
-   "ctx": "Anthropic is the largest single hop-0 surface in the cascade study (6 of 40). A new slug on this page is day-zero.",
-   "acts": [
-    {
-     "label": "Open announcement",
-     "href": "https://www.anthropic.com/news/risk-report-updates",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "anthropic-news",
-   "detectedAt": "2026-12-11T00:30:26.310Z",
-   "tier": "A",
-   "itemTs": null,
-   "sub": "anthropic.com/news · hop 0",
-   "extract": {
-    "ok": true,
-    "chars": 5492,
-    "lead": "In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments. In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improvin",
-    "truncated": false,
-    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic",
-    "fetchedAt": "2026-12-11T00:30:26.310Z",
-    "full": "full/f-anthropic-news-1459k5i.txt"
-   },
-   "clock": "daily",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0ervzgu",
-   "pri": 18,
-   "kind": "note",
-   "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-   "ctx": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspec",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.15487v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T06:00:26.226Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T18:58:34.000Z",
-   "sub": "arXiv cs.AI · introduces \"Refinement Loop\"",
-   "extract": {
-    "ok": true,
-    "chars": 4491,
-    "lead": "Computer Science > Computer Vision and Pattern Recognition arXiv:2612.15487v1 (cs) [Submitted on 9 Dec 2026] Title: AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim Authors: Congrong Xu , Siyuan Bian , Jun Gao View a PDF of the paper titled AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim, by Congrong Xu and 2 other authors View PDF HTML (experimental) Abstract: Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object poses and light powers, by trial and error, which is slow and imprecise. Both, however, are well-studied problems in 3D vision. We present AHa-3D, a harness that brings 3D vision into the agentic lo",
-    "truncated": false,
-    "title": "[2612.15487v1] AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-    "fetchedAt": "2026-12-10T06:00:26.226Z",
-    "full": "full/f-arxiv-cs.AI-0ervzgu.txt"
-   },
-   "clock": "slow",
-   "questions": [
-    "model-switch",
-    "agent-craft"
-   ]
-  },
-  {
-   "id": "f-arxiv-cs.AI-0sorgul",
-   "pri": 45,
-   "kind": "note",
-   "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
-   "ctx": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not detectably decrease in Telugu or Kannada (Telugu is exploratory), and increases in Hindi under both LL",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.15419v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T06:00:26.226Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T18:22:03.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-02b20sw",
-   "pri": 45,
-   "kind": "note",
-   "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
-   "ctx": "LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over-corrected and reported almost nothing (multiplicity paralysis). We compare a statistician prompt, stratified statistics, and SignalGuard, a ledger that counts every hypothesis the database evaluates and certifies findings against the corre",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.15333v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-10T05:00:26.215Z",
-   "tier": "B",
-   "itemTs": "2026-12-09T17:19:37.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2480,11 +2455,11 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 95,
-   "daily": 5
+   "slow": 96,
+   "daily": 4
   },
-  "routed": 28,
-  "unrouted": 72,
+  "routed": 25,
+  "unrouted": 75,
   "unmappedLaneFamilies": []
  }
 }
