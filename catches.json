@@ -1,7 +1,32 @@
 {
- "generatedAt": "2026-12-18T15:00:39.969Z",
+ "generatedAt": "2026-12-18T15:30:42.167Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-status-1drv6b4",
+   "pri": 33,
+   "kind": "note",
+   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+   "ctx": "Dec 18 , 15:27 UTC Identified - We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. We will provide an update as soon as possible.",
+   "acts": [
+    {
+     "label": "Open",
+     "href": "https://status.claude.com/incidents/2bh29nlrjdcv",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-status",
+   "detectedAt": "2026-12-18T15:30:26.201Z",
+   "tier": "A",
+   "itemTs": "2026-12-18T15:27:46.000Z",
+   "sub": "anthropic-status",
+   "clock": "daily",
+   "questions": [
+    "model-switch"
+   ]
+  },
   {
    "id": "f-arxiv-cs.AI-002m1w4",
    "pri": 45,
@@ -2390,31 +2415,6 @@
    "questions": [
     "agent-craft"
    ]
-  },
-  {
-   "id": "f-anthropic-status-1qibme5",
-   "pri": 33,
-   "kind": "note",
-   "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
-   "ctx": "Dec 11 , 00:52 UTC Monitoring - A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery. Dec 11 , 00:49 UTC Investigating - We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2, and to Claude Opus 5.5 in fast mode. We will provide an update as soon as possible.",
-   "acts": [
-    {
-     "label": "Open",
-     "href": "https://status.claude.com/incidents/ny2cxjf1b0hr",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "anthropic-status",
-   "detectedAt": "2026-12-11T01:00:26.367Z",
-   "tier": "A",
-   "itemTs": "2026-12-11T00:52:35.000Z",
-   "sub": "anthropic-status",
-   "clock": "daily",
-   "questions": [
-    "model-switch"
-   ]
   }
  ],
  "clicks": {
@@ -2458,8 +2458,8 @@
  },
  "editorial": {
   "clocks": {
-   "slow": 96,
-   "daily": 4
+   "daily": 4,
+   "slow": 96
   },
   "routed": 25,
   "unrouted": 75,
