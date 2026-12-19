@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-19T01:30:30.812Z",
+ "generatedAt": "2026-12-19T02:00:43.804Z",
  "count": 100,
  "catches": [
+  {
+   "id": "f-anthropic-news-1omsnyi",
+   "pri": 6,
+   "kind": "note",
+   "title": "Anthropic — Expanding safeguards ai research",
+   "ctx": "Anthropic is the largest single hop-0 surface in the cascade study (6 of 40). A new slug on this page is day-zero.",
+   "acts": [
+    {
+     "label": "Open announcement",
+     "href": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "primary": true
+    }
+   ],
+   "source": "feed",
+   "lane": "brief",
+   "detector": "anthropic-news",
+   "detectedAt": "2026-12-19T02:00:26.249Z",
+   "tier": "A",
+   "itemTs": null,
+   "sub": "anthropic.com/news · hop 0",
+   "extract": {
+    "ok": true,
+    "chars": 10355,
+    "lead": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer Overview We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area. We aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model. AI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to he",
+    "truncated": false,
+    "title": "Expanding our safeguards on AI research \\ Anthropic",
+    "fetchedAt": "2026-12-19T02:00:26.249Z",
+    "full": "full/f-anthropic-news-1omsnyi.txt"
+   },
+   "clock": "daily",
+   "questions": []
+  },
   {
    "id": "f-anthropic-status-1drv6b4",
    "pri": 33,
@@ -2390,31 +2422,6 @@
    "sub": "arXiv cs.AI",
    "clock": "slow",
    "questions": []
-  },
-  {
-   "id": "f-arxiv-cs.AI-0qpt2vh",
-   "pri": 45,
-   "kind": "note",
-   "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
-   "ctx": "Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during disease outbreaks. However, systematic reviews used to synthesize these parameters remain labor-intensive and time-consuming. Here, we developed EpiParamAgent, a large language model (LLM)-based agent that automates the systematic review workflow from a user-specified Boolean query to final parameter estimation, without human int",
-   "acts": [
-    {
-     "label": "Open paper",
-     "href": "https://arxiv.org/abs/2612.16120v1",
-     "primary": true
-    }
-   ],
-   "source": "feed",
-   "lane": "brief",
-   "detector": "arxiv-cs.AI",
-   "detectedAt": "2026-12-11T03:00:26.225Z",
-   "tier": "B",
-   "itemTs": "2026-12-10T04:52:13.000Z",
-   "sub": "arXiv cs.AI",
-   "clock": "slow",
-   "questions": [
-    "agent-craft"
-   ]
   }
  ],
  "clicks": {
@@ -2458,11 +2465,11 @@
  },
  "editorial": {
   "clocks": {
-   "daily": 4,
-   "slow": 96
+   "daily": 5,
+   "slow": 95
   },
-  "routed": 25,
-  "unrouted": 75,
+  "routed": 24,
+  "unrouted": 76,
   "unmappedLaneFamilies": []
  }
 }
